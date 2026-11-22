@@ -1,62 +1,62 @@
 {
-  "date": "2026-11-21",
-  "greeting": "Good morning, Rick! Happy Saturday, grab a coffee and enjoy a relaxed scroll through today's tech news.",
+  "date": "2026-11-22",
+  "greeting": "Good morning, Rick! Happy Sunday, grab a coffee and enjoy a relaxed Black Friday week preview.",
   "items": [
     {
-      "title": "YouTube could pay $3 billion to settle social media addiction lawsuits with school districts",
-      "url": "https://www.engadget.com/2323927/youtube-could-pay-3-billion-to-settle-social-media-addiction-lawsuits-with-school-districts/",
+      "title": "FBI and USDA were reportedly targeted in back-to-back cyberattacks",
+      "url": "https://www.engadget.com/2324179/fbi-and-usda-were-reportedly-targeted-in-back-to-back-cyberattacks/",
       "source": "Engadget",
       "tag": "Big story",
-      "note": "YouTube may pay around $3 billion to thousands of US school districts that say the app hurts students' mental health. The deal would also add new safety features for teens, something every former teacher can appreciate."
+      "note": "Hackers reportedly got into the FBI's national criminal records database and a USDA payments system this week. Both agencies are still investigating, and it's not yet clear if the two attacks are connected."
     },
     {
-      "title": "iOS 27 lets you use two iPhones with the same phone number",
-      "url": "https://9to5mac.com/2026/11/20/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
-      "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "A handy change in iOS 27: if you carry two iPhones, you can now keep the same phone number on both. Calls and texts follow you to whichever one you pick up."
-    },
-    {
-      "title": "Best Apple Black Friday deals now live: AirPods, MacBook Neo, Series 12, M6 MacBook Pro, more [Updated]",
-      "url": "https://9to5mac.com/2026/11/20/best-apple-black-friday-deals-now-live/",
+      "title": "AirPods Pro 3 just got even cheaper, now $169 ($80 off)",
+      "url": "https://9to5mac.com/2026/11/22/airpods-pro-3-just-got-even-cheaper-now-169-80-off/",
       "source": "9to5Mac",
       "tag": "Deals",
-      "note": "Black Friday sales are already live, and 9to5Mac rounded up the best Apple deals in one spot. AirPods Pro 3, AirPods Max 2, and Apple Watch Series 12 are at some of their lowest prices yet."
+      "note": "Amazon dropped AirPods Pro 3 to $169.99, about $80 off and within a dollar of the best price ever. A great early Black Friday pick if you or Jen want new earbuds."
     },
     {
-      "title": "Google Gemini Partners With Watch Duty to Clear Static From Firefighter Radio",
-      "url": "https://www.cnet.com/tech/services-and-software/google-gemini-clears-firefighter-radio-static/",
-      "source": "CNET",
-      "tag": "AI",
-      "note": "Google's Gemini team spent six months working with the wildfire app Watch Duty to clean up static on firefighter radio calls. It's a nice example of AI doing real good when it counts."
+      "title": "iOS 27: My favorite new iPhone features (other than AI)",
+      "url": "https://9to5mac.com/2026/11/21/ios-27-my-favorite-new-iphone-features-other-than-ai/",
+      "source": "9to5Mac",
+      "tag": "Apple",
+      "note": "A handy roundup of the little iOS 27 extras, like full quality photos in Shared Albums and a separate volume setting for alarms. Worth a quick skim to find something new on your iPhone."
     },
     {
-      "title": "New Hyundai Elantra Hybrid Debuts With 53 Mpg, AI in the Dash",
-      "url": "https://www.cnet.com/roadshow/automobiles/2028-hyundai-elantra-hybrid-sedan-ai-assistant-la-auto-show/",
+      "title": "Genesis launches hybrids at the LA Auto Show, extended-range EV coming in 2027",
+      "url": "https://www.cnet.com/roadshow/automobiles/genesis-g80-gv80-hybrids-laas-debut-arriving-in-2027/",
       "source": "CNET",
       "tag": "Cars",
-      "note": "Hyundai showed off a redesigned Elantra Hybrid at the LA Auto Show that aims for about 53 mpg. It also gets a new AI voice assistant and one-pedal driving like an electric car."
+      "note": "Genesis is adding a 347 horsepower hybrid to its G80 sedan and GV80 SUV, more power with better gas mileage. It also teased a plug-in EV with a gas backup good for about 640 miles."
     },
     {
-      "title": "Are We There Yet? NASA’s Escapade Is Officially Heading to Mars",
-      "url": "https://www.cnet.com/science/space/nasa-escapade-mars-gravity-assist/",
-      "source": "CNET",
-      "tag": "Science/Space",
-      "note": "NASA's twin Mars probes, nicknamed Blue and Gold, spent a year looping near Earth and just used a flyby to slingshot toward the red planet. No space agency has tried staging a Mars trip like this before."
-    },
-    {
-      "title": "Teenage Engineering's first CD player kind of looks like a turntable",
-      "url": "https://www.engadget.com/2323390/teenage-engineerings-first-cd-player-kind-of-looks-like-a-turntable/",
-      "source": "Engadget",
-      "tag": "Fun",
-      "note": "Teenage Engineering made a $329 CD player where the disc spins right on top like a record. A fun, retro gadget for anyone who still has a stack of CDs in the closet."
-    },
-    {
-      "title": "Google rolls out new search homepage with AI chat history and no search button",
-      "url": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
+      "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
+      "url": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
       "source": "Ars Technica",
+      "tag": "Science/Space",
+      "note": "Researchers estimate that if drugs like Ozempic were widely used, people eating less could free up farmland bigger than Italy. Pair it with healthier diets and millions of lives could be saved each year by 2050."
+    },
+    {
+      "title": "Signal restricts mobile screenshots as it confronts the threat of AI surveillance",
+      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
+      "source": "TechCrunch",
       "tag": "AI",
-      "note": "The Google.com homepage you've used for years is getting a makeover with AI chat built right in, and the classic search button is gone. Here's what you'll see next time you open it."
+      "note": "The private messaging app Signal is now limiting screenshots, worried that new AI helpers built into phones can read everything on your screen. It's a sign of the privacy tug of war coming with AI assistants."
+    },
+    {
+      "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
+      "url": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
+      "source": "Ars Technica",
+      "tag": "Fun",
+      "note": "The follow up to the hit Godzilla Minus One gets a rave review, with big heart, great effects, and two giant monsters slugging it out. Sounds like a fun movie night pick."
+    },
+    {
+      "title": "Salon is an Apple TV app that turns your TV into a picture frame",
+      "url": "https://9to5mac.com/2026/11/21/indie-app-spotlight-salon-is-an-apple-tv-app-that-turns-your-tv-into-a-picture-frame/",
+      "source": "9to5Mac",
+      "tag": "Fun",
+      "note": "This app shows over 1,000 famous museum paintings or your own iCloud photos on an idle TV, like a fancy Frame TV. A neat idea for family photos during the holidays."
     }
   ]
 }
