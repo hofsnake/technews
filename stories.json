@@ -1,62 +1,61 @@
 {
-  "date": "2026-11-22",
-  "greeting": "Good morning, Rick! Happy Sunday, grab a coffee and enjoy a relaxed Black Friday week preview.",
+  "date": "2026-12-12",
+  "greeting": "Good morning, Rick! Happy Saturday, here's a fresh batch of the tech news you like, with the Geminid meteor shower coming up tomorrow night.",
   "items": [
     {
-      "title": "FBI and USDA were reportedly targeted in back-to-back cyberattacks",
-      "url": "https://www.engadget.com/2324179/fbi-and-usda-were-reportedly-targeted-in-back-to-back-cyberattacks/",
-      "source": "Engadget",
-      "tag": "Big story",
-      "note": "Hackers reportedly got into the FBI's national criminal records database and a USDA payments system this week. Both agencies are still investigating, and it's not yet clear if the two attacks are connected."
-    },
-    {
-      "title": "AirPods Pro 3 just got even cheaper, now $169 ($80 off)",
-      "url": "https://9to5mac.com/2026/11/22/airpods-pro-3-just-got-even-cheaper-now-169-80-off/",
+      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
       "source": "9to5Mac",
-      "tag": "Deals",
-      "note": "Amazon dropped AirPods Pro 3 to $169.99, about $80 off and within a dollar of the best price ever. A great early Black Friday pick if you or Jen want new earbuds."
+      "tag": "Big story",
+      "note": "OpenAI released GPT-6.3 Astra, its new flagship model, saying it is smarter, faster, and a better collaborator. Plus, Pro, and Business users also get three times the usage compared with the previous version."
     },
     {
-      "title": "iOS 27: My favorite new iPhone features (other than AI)",
-      "url": "https://9to5mac.com/2026/11/21/ios-27-my-favorite-new-iphone-features-other-than-ai/",
+      "title": "iOS 27.3 launches next week: Here are my three favorite new features",
+      "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "A handy roundup of the little iOS 27 extras, like full quality photos in Shared Albums and a separate volume setting for alarms. Worth a quick skim to find something new on your iPhone."
+      "note": "iOS 27.3 arrives on iPhone in the next few days with a redesigned Health app, including a new Longevity tab that can estimate your Health Age. Siri AI also learns more ways to control Apple's own apps."
     },
     {
-      "title": "Genesis launches hybrids at the LA Auto Show, extended-range EV coming in 2027",
-      "url": "https://www.cnet.com/roadshow/automobiles/genesis-g80-gv80-hybrids-laas-debut-arriving-in-2027/",
-      "source": "CNET",
-      "tag": "Cars",
-      "note": "Genesis is adding a 347 horsepower hybrid to its G80 sedan and GV80 SUV, more power with better gas mileage. It also teased a plug-in EV with a gas backup good for about 640 miles."
-    },
-    {
-      "title": "GLP-1 drugs could have a surprisingly large environmental payoff",
-      "url": "https://arstechnica.com/health/2026/11/glp-1-drugs-could-have-a-surprisingly-large-environmental-payoff/",
-      "source": "Ars Technica",
-      "tag": "Science/Space",
-      "note": "Researchers estimate that if drugs like Ozempic were widely used, people eating less could free up farmland bigger than Italy. Pair it with healthier diets and millions of lives could be saved each year by 2050."
-    },
-    {
-      "title": "Signal restricts mobile screenshots as it confronts the threat of AI surveillance",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "source": "TechCrunch",
-      "tag": "AI",
-      "note": "The private messaging app Signal is now limiting screenshots, worried that new AI helpers built into phones can read everything on your screen. It's a sign of the privacy tug of war coming with AI assistants."
-    },
-    {
-      "title": "Review: Godzilla Minus Zero joins the list of truly stellar sequels",
-      "url": "https://arstechnica.com/culture/2026/11/review-godzilla-minus-zero-is-everything-we-could-want-in-a-sequel/",
-      "source": "Ars Technica",
-      "tag": "Fun",
-      "note": "The follow up to the hit Godzilla Minus One gets a rave review, with big heart, great effects, and two giant monsters slugging it out. Sounds like a fun movie night pick."
-    },
-    {
-      "title": "Salon is an Apple TV app that turns your TV into a picture frame",
-      "url": "https://9to5mac.com/2026/11/21/indie-app-spotlight-salon-is-an-apple-tv-app-that-turns-your-tv-into-a-picture-frame/",
+      "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming",
+      "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming/",
       "source": "9to5Mac",
-      "tag": "Fun",
-      "note": "This app shows over 1,000 famous museum paintings or your own iCloud photos on an idle TV, like a fancy Frame TV. A neat idea for family photos during the holidays."
+      "tag": "Apple",
+      "note": "Apple is reportedly planning its biggest iPhone lineup ever, with as many as eight new models in 2027. The iPhone 18, 18e, and Air 2 could come early in the year, with four Pro models and a second folding iPhone Duo in the fall."
+    },
+    {
+      "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
+      "url": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
+      "source": "9to5Mac",
+      "tag": "Deals",
+      "note": "Amazon's holiday sale has AirPods Pro 3 back down to $149, $100 off, plus the M5 MacBook Air at $999 and discounts on iPads and Apple Watches. Worth a look if you're still finishing Christmas shopping."
+    },
+    {
+      "title": "Meta Will Start Blocking AI Agents From WhatsApp",
+      "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
+      "source": "CNET",
+      "tag": "AI",
+      "note": "Starting Monday, Dec. 14, Meta will block general purpose AI assistants from working inside WhatsApp, including its own. AI agents that people text to book things or pay bills will have to move to other apps."
+    },
+    {
+      "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
+      "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
+      "source": "Electrek",
+      "tag": "Cars",
+      "note": "A video from Phoenix shows a man stepping out of a Tesla Cybercab and setting a doll on a milk crate by the road, apparently to test whether the robotaxi stops for small figures. Tesla hasn't explained it, and it comes as Cybercab deliveries to buyers get closer."
+    },
+    {
+      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
+      "url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "Voyager 1 stopped sending its data in mid November, but NASA says it is sending engineering data home again after the team reset an onboard computer. The nearly 50 year old probe is now more than a light day from Earth."
+    },
+    {
+      "title": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026",
+      "url": "https://www.fool.com/investing/2026/12/12/warren-buffett-quote-1993-explains-why-berkshire-hathaway-made-alphabet-biggest-investment-2026/",
+      "source": "The Motley Fool",
+      "note": "A smart money look at Berkshire Hathaway, which made Alphabet, Google's parent company, its biggest new investment of 2026. The stock now trades below the price Berkshire paid earlier this year."
     }
   ]
 }
