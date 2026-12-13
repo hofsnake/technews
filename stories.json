@@ -1,61 +1,62 @@
 {
-  "date": "2026-12-12",
-  "greeting": "Good morning, Rick! Happy Saturday, grab a coffee and enjoy today's tech news.",
+  "date": "2026-12-13",
+  "greeting": "Good morning, Rick! Happy Sunday, pour a cup of coffee and enjoy a relaxed look at today's tech news.",
   "items": [
     {
-      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
-      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-      "source": "9to5Mac",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "source": "TechCrunch",
       "tag": "Big story",
-      "note": "OpenAI released GPT-6.3 Astra, its new flagship model, saying it is smarter, faster, and a better collaborator. Plus, Pro, and Business users also get three times the usage compared with the previous version."
+      "note": "Reports say ChatGPT maker OpenAI's sales growth has nearly stalled, with business customers growing just 1% a month. It's a big signal for the AI boom and the tech stocks riding it."
     },
     {
-      "title": "iOS 27.3 launches next week: Here are my three favorite new features",
-      "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
-      "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "iOS 27.3 arrives on iPhone in the next few days with a redesigned Health app, including a new Longevity tab that can estimate your Health Age. Siri AI also learns more ways to control Apple's own apps."
+      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: 'Fake news'",
+      "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
+      "source": "Teslarati",
+      "tag": "Cars",
+      "note": "A column claimed Musk pushed for a big premium for Tesla shareholders in failed merger talks with SpaceX, and Musk replied simply, \"Fake news.\" Worth knowing if you follow Tesla or SpaceX stock."
     },
     {
-      "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming",
-      "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming/",
-      "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "Apple is reportedly planning its biggest iPhone lineup ever, with as many as eight new models in 2027. The iPhone 18, 18e, and Air 2 could come early in the year, with four Pro models and a second folding iPhone Duo in the fall."
-    },
-    {
-      "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
+      "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, MacBook $400+ off, more",
       "url": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
       "source": "9to5Mac",
       "tag": "Deals",
-      "note": "Amazon's holiday sale has AirPods Pro 3 back down to $149, $100 off, plus the M5 MacBook Air at $999 and discounts on iPads and Apple Watches. Worth a look if you're still finishing Christmas shopping."
+      "note": "AirPods Pro 3 are back to $100 off, the M5 MacBook Air is at its $999 Black Friday low, and Apple Watch Series 12 is $100 off. Order soon if you want them before Christmas."
     },
     {
-      "title": "Meta Will Start Blocking AI Agents From WhatsApp",
-      "url": "https://www.cnet.com/tech/services-and-software/meta-is-blocking-ai-agents-from-whatsapp/",
-      "source": "CNET",
+      "title": "Apple Pay Now Lets You 'Pay Later' With PayPal",
+      "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
+      "source": "MacRumors",
+      "tag": "Apple",
+      "note": "When you check out with Apple Pay on your iPhone, you can now pick PayPal's Pay in 4 or monthly payments. It's rolling out to U.S. users over the next few weeks."
+    },
+    {
+      "title": "CarPlay now has two different Claude apps",
+      "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
+      "source": "9to5Mac",
       "tag": "AI",
-      "note": "Starting Monday, Dec. 14, Meta will block general purpose AI assistants from working inside WhatsApp, including its own. AI agents that people text to book things or pay bills will have to move to other apps."
+      "note": "Anthropic's new Claude Duet assistant, which can check your email and calendar and work on tasks for you, now runs in CarPlay. You can talk to it right from your car's screen."
     },
     {
-      "title": "Tesla caught running janky Cybercab test with dolls on milk crates",
-      "url": "https://electrek.co/2026/12/11/tesla-cybercab-janky-test-dolls-milk-crates/",
-      "source": "Electrek",
+      "title": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
+      "url": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements/",
+      "source": "InsideEVs",
       "tag": "Cars",
-      "note": "A video from Phoenix shows a man stepping out of a Tesla Cybercab and setting a doll on a milk crate by the road, apparently to test whether the robotaxi stops for small figures. Tesla hasn't explained it, and it comes as Cybercab deliveries to buyers get closer."
+      "note": "Rivian showed off its first robotaxi and a hands-free driving update coming to its existing SUVs and trucks. Uber plans driverless rides in Rivians in two U.S. cities by 2028."
     },
     {
-      "title": "NASA's Voyager 1 probe phones home from interstellar space after 4 weeks of silence",
-      "url": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence",
-      "source": "Space.com",
+      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
+      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "source": "Ars Technica",
       "tag": "Science/Space",
-      "note": "Voyager 1 stopped sending its data in mid November, but NASA says it is sending engineering data home again after the team reset an onboard computer. The nearly 50 year old probe is now more than a light day from Earth."
+      "note": "With a record \"Super El Nino\" flooding parts of South America, scientists are testing an early warning system to spot disease outbreaks before they spread. A good read on weather and health."
     },
     {
-      "title": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026",
-      "url": "https://www.fool.com/investing/2026/12/12/warren-buffett-quote-1993-explains-why-berkshire-hathaway-made-alphabet-biggest-investment-2026/",
-      "source": "The Motley Fool",
-      "note": "A smart money look at Berkshire Hathaway, which made Alphabet, Google's parent company, its biggest new investment of 2026. The stock now trades below the price Berkshire paid earlier this year."
+      "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
+      "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+      "source": "Teslarati",
+      "tag": "Fun",
+      "note": "A Tesla robotaxi in Miami got stuck when a cat sat in the street and refused to move. Musk laughed it off and promised \"improvements are coming.\""
     }
   ]
 }
