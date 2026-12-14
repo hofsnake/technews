@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-13",
-  "greeting": "Good morning, Rick! Happy Sunday, pour a cup of coffee and enjoy a relaxed look at today's tech news.",
+  "date": "2026-12-14",
+  "greeting": "Good morning, Rick! Happy Monday, here is a fresh batch of tech news to start your week.",
   "items": [
     {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
+      "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+      "url": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "source": "CNBC",
       "tag": "Big story",
-      "note": "Reports say ChatGPT maker OpenAI's sales growth has nearly stalled, with business customers growing just 1% a month. It's a big signal for the AI boom and the tech stocks riding it."
+      "note": "Facebook, Instagram, and WhatsApp had problems Monday, with WhatsApp photos failing to send and some feeds not loading. Meta says it is aware of the issue and apologized, so if your apps acted up, it was not your phone."
     },
     {
-      "title": "Elon Musk debunks Tesla-SpaceX merger rumors: 'Fake news'",
-      "url": "https://www.teslarati.com/elon-musk-debunks-tesla-spacex-merger-rumors-fake-news/",
-      "source": "Teslarati",
-      "tag": "Cars",
-      "note": "A column claimed Musk pushed for a big premium for Tesla shareholders in failed merger talks with SpaceX, and Musk replied simply, \"Fake news.\" Worth knowing if you follow Tesla or SpaceX stock."
-    },
-    {
-      "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, MacBook $400+ off, more",
-      "url": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
-      "source": "9to5Mac",
-      "tag": "Deals",
-      "note": "AirPods Pro 3 are back to $100 off, the M5 MacBook Air is at its $999 Black Friday low, and Apple Watch Series 12 is $100 off. Order soon if you want them before Christmas."
-    },
-    {
-      "title": "Apple Pay Now Lets You 'Pay Later' With PayPal",
-      "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/",
+      "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label",
+      "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/",
       "source": "MacRumors",
       "tag": "Apple",
-      "note": "When you check out with Apple Pay on your iPhone, you can now pick PayPal's Pay in 4 or monthly payments. It's rolling out to U.S. users over the next few weeks."
+      "note": "Apple CEO John Ternus says he uses Siri's new AI many times a day, even asking it how to work a hotel coffee machine in Germany. He pushed back on critics who say Apple is too passive about AI."
     },
     {
-      "title": "CarPlay now has two different Claude apps",
-      "url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
-      "source": "9to5Mac",
-      "tag": "AI",
-      "note": "Anthropic's new Claude Duet assistant, which can check your email and calendar and work on tasks for you, now runs in CarPlay. You can talk to it right from your car's screen."
-    },
-    {
-      "title": "Rivian Had Its Big Autonomy Day. Here's What We Learned",
-      "url": "https://insideevs.com/news/818636/rivian-autonomy-day-all-announcements/",
-      "source": "InsideEVs",
-      "tag": "Cars",
-      "note": "Rivian showed off its first robotaxi and a hands-free driving update coming to its existing SUVs and trucks. Uber plans driverless rides in Rivians in two U.S. cities by 2028."
-    },
-    {
-      "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-      "url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
       "source": "Ars Technica",
-      "tag": "Science/Space",
-      "note": "With a record \"Super El Nino\" flooding parts of South America, scientists are testing an early warning system to spot disease outbreaks before they spread. A good read on weather and health."
+      "tag": "AI",
+      "note": "When Spirit Airlines went bankrupt, Google offered $10 million for the airline's old company emails and records to train AI. Workers are pushing back, and it raises real privacy questions about where your data ends up."
     },
     {
-      "title": "Tesla Cybercab held hostage in Miami by a cat, and Elon Musk is laughing",
-      "url": "https://www.teslarati.com/tesla-cybercab-cat-miami-elon-musk/",
+      "title": "Every Tesla owner with AI4 just got big Robotaxi news from Elon Musk",
+      "url": "https://www.teslarati.com/every-tesla-owner-with-ai4-just-got-big-robotaxi-news-from-elon-musk",
       "source": "Teslarati",
+      "tag": "Cars",
+      "note": "Elon Musk says every Tesla built with the AI4 computer can be a robotaxi, not just the new Cybercab. He says the Cybercab is mainly about making each self-driving mile cheaper."
+    },
+    {
+      "title": "NASA maps previously unknown structures at the most distant edges of our solar system",
+      "url": "https://www.space.com/astronomy/solar-system/nasa-maps-previously-unknown-structures-at-the-most-distant-edges-of-our-solar-system",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "NASA's new IMAP probe is mapping strange ribbons and filaments at the very edge of the sun's protective bubble. These structures help show how the sun shields us from cosmic rays."
+    },
+    {
+      "title": "Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179",
+      "url": "https://www.macrumors.com/2026/12/13/apple-watch-se-3-starting-at-179/",
+      "source": "MacRumors",
+      "tag": "Deals",
+      "note": "The Apple Watch SE 3 is back to its Black Friday low, starting at $179 for the 40mm GPS model. It might be your last good chance to get one before Christmas."
+    },
+    {
+      "title": "Oracle and Anthropic divide the tech trade",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html",
+      "source": "CNBC",
+      "tag": "AI",
+      "note": "CNBC's morning briefing looks at how Oracle and Anthropic are pulling tech stocks in two different directions this week. A handy read if you are watching the big AI names in your portfolio."
+    },
+    {
+      "title": "Geminid meteor shower 2026 puts on a spectacular show worldwide (photos)",
+      "url": "https://www.space.com/stargazing/meteor-showers/geminid-meteor-shower-2026-puts-on-a-spectacular-show-worldwide-photos",
+      "source": "Space.com",
       "tag": "Fun",
-      "note": "A Tesla robotaxi in Miami got stuck when a cat sat in the street and refused to move. Musk laughed it off and promised \"improvements are coming.\""
+      "note": "The Geminid meteor shower peaked overnight and lit up skies around the world. Space.com gathered some of the best photos, and they are worth a look with your coffee."
     }
   ]
 }
