@@ -1,62 +1,55 @@
 {
- "date": "2026-12-15",
- "greeting": "Good morning, Rick! A made in Texas Mac, a Starship date, and some last minute AirPods deals are on the menu today.",
+ "date": "2026-12-16",
+ "greeting": "Good morning, Rick! Here is your top tech news to kick off the day.",
  "items": [
   {
-   "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+   "title": "Oracle pops 10% as analysts applaud earnings momentum",
+   "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
    "source": "CNBC",
    "tag": "Big story",
-   "note": "Nvidia stock fell 3.1% Monday to its lowest close since May 2025, wiping out the bounce from Jensen Huang's return as CEO. A big one to watch if you follow the AI chip stocks."
+   "note": "Oracle shares jumped following strong earnings momentum that caught the attention of Wall Street analysts."
   },
   {
-   "title": "The first Mac minis built in the US are now shipping to customers",
-   "url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
-   "source": "9to5Mac",
-   "tag": "Apple",
-   "note": "Apple says the first Mac minis assembled at its Houston, Texas plant are shipping now and will reach customers starting next week. A neat Texas connection for a Mac."
+   "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+   "url": "https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/",
+   "source": "TechCrunch",
+   "tag": "Cars",
+   "note": "European Union countries voted to approve Tesla's assisted driving software, so drivers across Europe can start getting it. A big win for Tesla's self-driving push."
   },
   {
-   "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-   "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-   "source": "CNBC",
-   "tag": "Apple",
-   "note": "Apple is holding back Siri Recap and Live Rewind, the Apple Watch features meant to help you remember details from conversations. Apple says it wants more time to refine them after feedback."
-  },
-  {
-   "title": "Deals: AirPods 5 $89, Pro 3 $100 off, MacBook Neo $80 off, Apple Watch SE 3 $179, more",
-   "url": "https://9to5mac.com/2026/12/14/deals-airpods-5-pro-3-macbook-neo-apple-watch/",
+   "title": "Deals: M5 MacBook Air $400 off, AirPods Pro 3 $100 off, official Watch bands, chargers, more",
+   "url": "https://9to5mac.com/2026/12/15/deals-m5-macbook-air-airpods-pro-3-official-watch-bands/",
    "source": "9to5Mac",
    "tag": "Deals",
-   "note": "Ten days before Christmas, AirPods Pro 3 are back to $100 off and AirPods 5 are at an $89 low. The Apple Watch SE 3 is also back to $179 if you still need a gift."
+   "note": "There are some notable holiday discounts floating around on Apple gear right now, including hefty price cuts on MacBooks."
   },
   {
-   "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
-   "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
-   "source": "9to5Mac",
+   "title": "Gemini's Mac Computer Use Feature is Now Free",
+   "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
+   "source": "MacRumors",
    "tag": "AI",
-   "note": "ChatGPT for Mac can now click and type for you while you tell it what to do by voice or text. It is a big step toward an AI helper that actually runs your computer."
+   "note": "Google is letting all Mac users try out Gemini's automated task features without paying a dime."
   },
   {
-   "title": "Tesla opens two Robotaxi-only Superchargers in Austin totaling 120 stalls",
-   "url": "https://www.teslarati.com/tesla-opens-two-robotaxi-only-superchargers-austin-totaling-120-stalls/",
-   "source": "Teslarati",
-   "tag": "Cars",
-   "note": "Tesla opened two private charging sites in Austin just for its robotaxi fleet, with 120 stalls in all. It is a sign Tesla is getting ready for a lot more driverless cars on the road."
-  },
-  {
-   "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
-   "url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
-   "source": "Ars Technica",
+   "title": "NASA probe reveals a heliosphere structure we've never seen before",
+   "url": "https://www.engadget.com/2347525/nasa-imap-reveals-heliosphere-filament/",
+   "source": "Engadget",
    "tag": "Science/Space",
-   "note": "SpaceX says Starship Flight 16 could launch as soon as Sunday, December 20, with small tweaks to help catch the booster. Another one worth watching live."
+   "note": "Scientists are taking a close look at a newly discovered filament structure at the edge of our solar system."
   },
   {
-   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-   "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "source": "CNBC",
-   "tag": "AI",
-   "note": "Oracle topped expectations as its cloud business grew 80% to $14.3 billion, and the stock rose after hours. AI demand is still paying off for the big cloud players."
+   "title": "Apple Shares Holiday Shipping Deadlines",
+   "url": "https://www.macrumors.com/2026/12/15/apple-shares-holiday-shipping-deadlines/",
+   "source": "MacRumors",
+   "tag": "Apple",
+   "note": "If you are planning to send any last-minute tech gifts, you will want to check Apple's final cutoff dates for delivery."
+  },
+  {
+   "title": "Rivian's R2 just got $6,000 cheaper, and more range",
+   "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range/",
+   "source": "Electrek",
+   "tag": "Cars",
+   "note": "Rivian is making its upcoming electric SUV a bit more tempting with a sizeable price drop and extended battery range."
   }
  ]
 }
