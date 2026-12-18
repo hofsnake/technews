@@ -1,62 +1,62 @@
 {
- "date": "2026-12-17",
- "greeting": "Good morning, Rick! Grab your coffee, here is your tech roundup to start the day.",
- "items": [
-  {
-   "title": "Apple announces $8.5 billion deal with Micron for memory",
-   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-   "source": "CNBC",
-   "tag": "Big story",
-   "note": "Apple is putting $8.5 billion into American-made memory chips from Micron as a worldwide chip shortage pushes gadget prices up. It is a big bet on building future iPhone parts here in the US."
-  },
-  {
-   "title": "Best Apple deals still shipping in time for Christmas (up to 40% off)",
-   "url": "https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/",
-   "source": "9to5Mac",
-   "tag": "Deals",
-   "note": "AirPods Pro 3 are $100 off, AirPods 5 are at an all-time low of $89, and AirTags start at $19, all still arriving before Christmas. Handy if you have any last-minute gifts left."
-  },
-  {
-   "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
-   "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
-   "source": "TechCrunch",
-   "tag": "Cars",
-   "note": "Tesla has applied to test cars with nobody behind the wheel on California roads, an early step toward a paid robotaxi service there. Expect a long approval process, but it is a real move forward."
-  },
-  {
-   "title": "ESA member states approve 1% of funding required for human spaceflight program",
-   "url": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
-   "source": "Ars Technica",
-   "tag": "Science/Space",
-   "note": "Europe put up only a tiny slice of the money needed for its own astronaut program, pushing the real decision to 2028. For now, Europe will keep leaning on partners to get people to space."
-  },
-  {
-   "title": "Google agrees to $1B FTC settlement over mandatory school AI Mode",
-   "url": "https://appleinsider.com/articles/26/12/16/google-agrees-to-1b-ftc-settlement-over-mandatory-school-ai-mode",
-   "source": "AppleInsider",
-   "tag": "AI",
-   "note": "Google will pay $1 billion and let parents and schools turn off its AI Mode in Search. As a former teacher, you will probably like that schools get a say in this."
-  },
-  {
-   "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-   "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
-   "source": "CNBC",
-   "tag": "AI",
-   "note": "Chip stocks are bouncing back as the Commerce Secretary heads to the Senate to answer questions about Nvidia and chip export rules. Worth a glance if you are keeping an eye on big tech stocks today."
-  },
-  {
-   "title": "Everyone's pivoting to military space, except this deep space startup",
-   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup",
-   "source": "Ars Technica",
-   "tag": "Science/Space",
-   "note": "A former SpaceX engineer is building a company focused purely on exploring deep space, starting with a mission to Mars. A fun read about someone chasing exploration instead of defense contracts."
-  },
-  {
-   "title": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
-   "url": "https://www.macrumors.com/2026/12/16/classic-youtube-app-icon-returns/",
-   "source": "MacRumors",
-   "tag": "Fun",
-   "note": "YouTube Premium members can now switch the app icon to the old TV set look from the original 2007 iPhone. A nice bit of nostalgia for your home screen."
-  }
- ]
+  "date": "2026-12-18",
+  "greeting": "Good morning, Rick! Happy Friday, grab your coffee and check out today's tech roundup.",
+  "items": [
+    {
+      "title": "Micron beats on earnings as revenue more than quadruples, stock still drops",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "source": "CNBC",
+      "tag": "Big story",
+      "note": "Memory chipmaker Micron topped Wall Street estimates with revenue surging more than fourfold from a year ago, fueled by AI demand and its new Apple deal. Even after a monster year with shares up about 200%, the stock dipped in early trading as investors weigh how long the boom can last."
+    },
+    {
+      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
+      "source": "MacRumors",
+      "tag": "Apple",
+      "note": "Apple officially moved the iPhone XS Max and iPhone 6s Plus onto its obsolete list, which means Apple Stores and authorized shops can no longer repair them. It is a good reminder of how quickly older iPhones age out of official support."
+    },
+    {
+      "title": "Apple Sports adds live weather and a playoff bracket",
+      "url": "https://9to5mac.com/2026/12/17/apple-sports-live-weather-college-football-playoff-bracket/",
+      "source": "9to5Mac",
+      "tag": "Fun",
+      "note": "The free Apple Sports app for iPhone just rolled out version 4.7 with real-time game weather updates and a full College Football Playoff bracket. Handy for tracking matchups and conditions right from your phone this weekend."
+    },
+    {
+      "title": "Anthropic adds new voice, writing and task execution tools to Claude",
+      "url": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/",
+      "source": "CNET",
+      "tag": "AI",
+      "note": "Anthropic upgraded Claude with new voice, writing, and task tools alongside broader language support for dictation and voice mode. AI assistants are getting much easier to use hands-free across everyday devices."
+    },
+    {
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "TechCrunch",
+      "tag": "Cars",
+      "note": "A Tesla Cybercab was involved in a single-vehicle crash with no injuries inside a newly expanded Texas service area. It is drawing fresh scrutiny as Tesla pushes to grow its driverless robotaxi network."
+    },
+    {
+      "title": "Science Corp. is making a \"living\" brain implant",
+      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+      "source": "Ars Technica",
+      "tag": "Science/Space",
+      "note": "Researchers at Science Corp. are developing a brain implant that combines living brain cells with tiny electronic parts to help treat Parkinson's disease. It is an early look at how biology and tech are blending in modern medicine."
+    },
+    {
+      "title": "Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas",
+      "url": "https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/",
+      "source": "MacRumors",
+      "tag": "Deals",
+      "note": "Amazon and Best Buy just knocked up to $114 off Apple's high-end Titanium and Ceramic Apple Watch Series 12 models. Worth a look if you or Jen have been eyeing an upgrade before the holidays."
+    },
+    {
+      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
+      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+      "source": "Engadget",
+      "tag": "AI",
+      "note": "OpenAI has launched ChatGPT for the Apple Watch, bringing its Dots personal AI agents straight to your wrist. It is another sign of AI helpers moving beyond phones and laptops into everyday wearables."
+    }
+  ]
 }
