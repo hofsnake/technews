@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-18",
-  "greeting": "Good morning, Rick! Happy Friday, grab your coffee and check out today's tech roundup.",
+  "date": "2026-12-19",
+  "greeting": "Good morning, Rick! Happy Saturday, grab your coffee and check out today's tech roundup.",
   "items": [
     {
-      "title": "Micron beats on earnings as revenue more than quadruples, stock still drops",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "source": "CNBC",
-      "tag": "Big story",
-      "note": "Memory chipmaker Micron topped Wall Street estimates with revenue surging more than fourfold from a year ago, fueled by AI demand and its new Apple deal. Even after a monster year with shares up about 200%, the stock dipped in early trading as investors weigh how long the boom can last."
-    },
-    {
-      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
-      "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
-      "source": "MacRumors",
-      "tag": "Apple",
-      "note": "Apple officially moved the iPhone XS Max and iPhone 6s Plus onto its obsolete list, which means Apple Stores and authorized shops can no longer repair them. It is a good reminder of how quickly older iPhones age out of official support."
-    },
-    {
-      "title": "Apple Sports adds live weather and a playoff bracket",
-      "url": "https://9to5mac.com/2026/12/17/apple-sports-live-weather-college-football-playoff-bracket/",
-      "source": "9to5Mac",
-      "tag": "Fun",
-      "note": "The free Apple Sports app for iPhone just rolled out version 4.7 with real-time game weather updates and a full College Football Playoff bracket. Handy for tracking matchups and conditions right from your phone this weekend."
-    },
-    {
-      "title": "Anthropic adds new voice, writing and task execution tools to Claude",
-      "url": "https://www.cnet.com/tech/services-and-software/anthropic-adds-new-voice-writing-and-task-execution-tools-to-claude/",
-      "source": "CNET",
-      "tag": "AI",
-      "note": "Anthropic upgraded Claude with new voice, writing, and task tools alongside broader language support for dictation and voice mode. AI assistants are getting much easier to use hands-free across everyday devices."
-    },
-    {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "tag": "Cars",
-      "note": "A Tesla Cybercab was involved in a single-vehicle crash with no injuries inside a newly expanded Texas service area. It is drawing fresh scrutiny as Tesla pushes to grow its driverless robotaxi network."
-    },
-    {
-      "title": "Science Corp. is making a \"living\" brain implant",
-      "url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
-      "source": "Ars Technica",
-      "tag": "Science/Space",
-      "note": "Researchers at Science Corp. are developing a brain implant that combines living brain cells with tiny electronic parts to help treat Parkinson's disease. It is an early look at how biology and tech are blending in modern medicine."
-    },
-    {
-      "title": "Apple Watch Series 12 Ceramic and Titanium Models Get Big Discounts Ahead of Christmas",
-      "url": "https://www.macrumors.com/2026/12/17/apple-watch-series-12-ceramic-titanium/",
-      "source": "MacRumors",
-      "tag": "Deals",
-      "note": "Amazon and Best Buy just knocked up to $114 off Apple's high-end Titanium and Ceramic Apple Watch Series 12 models. Worth a look if you or Jen have been eyeing an upgrade before the holidays."
-    },
-    {
-      "title": "ChatGPT on the Apple Watch gives you access to OpenAI's Dots personal agents",
-      "url": "https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/",
+      "title": "SpaceX will attempt a Starship double catch again this weekend",
+      "url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
       "source": "Engadget",
+      "tag": "Big story",
+      "note": "SpaceX is gearing up for another test flight this weekend to catch both Starship and its booster. It is one of the biggest engineering spectacles in spaceflight right now."
+    },
+    {
+      "title": "iOS 27.3's redesigned Apple Health app requires newer iPhone model",
+      "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
+      "source": "9to5Mac",
+      "tag": "Apple",
+      "note": "iOS 27.3 rolled out this week with a redesigned Apple Health app, though it requires an AI-compatible iPhone model. If you track your health stats on your iPhone, this explains which models get the upgrade."
+    },
+    {
+      "title": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
+      "url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
+      "source": "9to5Mac",
       "tag": "AI",
-      "note": "OpenAI has launched ChatGPT for the Apple Watch, bringing its Dots personal AI agents straight to your wrist. It is another sign of AI helpers moving beyond phones and laptops into everyday wearables."
+      "note": "Grok Bot now works with Apple CarPlay so you can talk to your AI agent hands-free while driving, just a week after its Apple Watch launch. CarPlay support also brings it to Apple's new HomeView display."
+    },
+    {
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "TechCrunch",
+      "tag": "AI",
+      "note": "Wall Street analysts are projecting massive future revenues for Anthropic even as the company and safety researchers push for guardrails on how fast AI moves. It is a telling look at the tug-of-war between big tech investors and AI safety."
+    },
+    {
+      "title": "EVs could cost $2,900 less than gas cars, without tax credits",
+      "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
+      "source": "Electrek",
+      "tag": "Cars",
+      "note": "A new study finds electric vehicles are on track to cost significantly less than comparable gas cars even without government tax credits. Lower battery costs are finally making EVs cheaper up front."
+    },
+    {
+      "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "New observations from the James Webb Space Telescope are bringing astronomers closer than ever to spotting the very first generation of stars formed after the Big Bang."
+    },
+    {
+      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend, here's when to look",
+      "url": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
+      "source": "Space.com",
+      "tag": "Fun",
+      "note": "A solar storm heading toward Earth could bring the northern lights farther south across parts of the US this weekend. Worth a quick look outside after dark if skies are clear."
+    },
+    {
+      "title": "Deals: PROLED XDR MacBook lowest price ever, AirPods Max 2 $150 off, AirPods Pro 3, Doorbusters, more",
+      "url": "https://9to5mac.com/2026/12/18/deals-proled-xdr-macbook-airpods-doorbusters/",
+      "source": "9to5Mac",
+      "tag": "Deals",
+      "note": "Pre-Christmas discounts are hitting several major Apple products right now, including $150 off AirPods Max 2 and a record-low price on the PROLED XDR MacBook."
     }
   ]
 }
