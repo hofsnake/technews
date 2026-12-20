@@ -1,62 +1,55 @@
 {
-  "date": "2026-12-19",
-  "greeting": "Good morning, Rick! Happy Saturday, grab your coffee and check out today's tech roundup.",
+  "date": "2026-12-20",
+  "greeting": "Good morning, Rick! Grab your coffee and get ready for a big Sunday with Starship Flight 16 on deck.",
   "items": [
     {
-      "title": "SpaceX will attempt a Starship double catch again this weekend",
-      "url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
-      "source": "Engadget",
+      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "source": "Space.com",
       "tag": "Big story",
-      "note": "SpaceX is gearing up for another test flight this weekend to catch both Starship and its booster. It is one of the biggest engineering spectacles in spaceflight right now."
+      "note": "SpaceX is targeting today for Starship Flight 16, featuring an ambitious double-catch attempt. Here is when the launch window opens and how to watch the livestream."
     },
     {
-      "title": "iOS 27.3's redesigned Apple Health app requires newer iPhone model",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
+      "title": "Apple says its Siri team is building the 'next generation of agents'",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "iOS 27.3 rolled out this week with a redesigned Apple Health app, though it requires an AI-compatible iPhone model. If you track your health stats on your iPhone, this explains which models get the upgrade."
+      "note": "New Apple job listings point to on-device AI agents being built by the Siri team for future iPhones. It is a clear look at where Apple plans to take Siri next."
     },
     {
-      "title": "Grok Bot comes to CarPlay a week after launching on Apple Watch",
-      "url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
-      "source": "9to5Mac",
-      "tag": "AI",
-      "note": "Grok Bot now works with Apple CarPlay so you can talk to your AI agent hands-free while driving, just a week after its Apple Watch launch. CarPlay support also brings it to Apple's new HomeView display."
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "tag": "AI",
-      "note": "Wall Street analysts are projecting massive future revenues for Anthropic even as the company and safety researchers push for guardrails on how fast AI moves. It is a telling look at the tug-of-war between big tech investors and AI safety."
-    },
-    {
-      "title": "EVs could cost $2,900 less than gas cars, without tax credits",
-      "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits/",
-      "source": "Electrek",
+      "title": "Tesla app gives Cybercab owners a Banish style drop off",
+      "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+      "source": "Teslarati",
       "tag": "Cars",
-      "note": "A new study finds electric vehicles are on track to cost significantly less than comparable gas cars even without government tax credits. Lower battery costs are finally making EVs cheaper up front."
+      "note": "The latest Tesla app update adds a clever drop-off flow for Cybercab that lets the car pull away and park itself after letting you out. Another neat step forward for robotaxi tech."
     },
     {
-      "title": "The James Webb Space Telescope is finally leading astronomers to the universe's first stars",
-      "url": "https://www.space.com/astronomy/james-webb-space-telescope/the-james-webb-space-telescope-is-finally-leading-astronomers-to-the-universes-first-stars",
-      "source": "Space.com",
+      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+      "source": "Engadget",
+      "tag": "AI",
+      "note": "Researchers used AI to identify the artist behind an unsigned 1808 sketchbook in under half an hour. A fun example of how AI tools are helping historians crack old puzzles."
+    },
+    {
+      "title": "What drove 2026's extraordinary heat and storms? El Nino is only part of the answer.",
+      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+      "source": "Ars Technica",
       "tag": "Science/Space",
-      "note": "New observations from the James Webb Space Telescope are bringing astronomers closer than ever to spotting the very first generation of stars formed after the Big Bang."
+      "note": "Scientists are looking back at what made 2026's weather so extreme, from record heat to intense storms. It breaks down the biggest factors in plain English."
     },
     {
-      "title": "Incoming coronal mass ejection could spark northern lights across parts of the US this weekend, here's when to look",
-      "url": "https://www.space.com/stargazing/auroras/incoming-coronal-mass-ejection-could-spark-northern-lights-across-parts-of-the-us-this-weekend-heres-when-to-look",
-      "source": "Space.com",
-      "tag": "Fun",
-      "note": "A solar storm heading toward Earth could bring the northern lights farther south across parts of the US this weekend. Worth a quick look outside after dark if skies are clear."
+      "title": "Hands-on: Anker's SmartTrack Card E40 lets you track your wallet with Find My",
+      "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+      "source": "9to5Mac",
+      "tag": "Apple",
+      "note": "Anker's slim new wallet tracker works right inside Apple's Find My app so you can locate a misplaced wallet from your iPhone. A practical everyday accessory if you want AirTag-style tracking without the bulk."
     },
     {
-      "title": "Deals: PROLED XDR MacBook lowest price ever, AirPods Max 2 $150 off, AirPods Pro 3, Doorbusters, more",
-      "url": "https://9to5mac.com/2026/12/18/deals-proled-xdr-macbook-airpods-doorbusters/",
+      "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
+      "url": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
       "source": "9to5Mac",
       "tag": "Deals",
-      "note": "Pre-Christmas discounts are hitting several major Apple products right now, including $150 off AirPods Max 2 and a record-low price on the PROLED XDR MacBook."
+      "note": "Final pre-Christmas markdowns are live on AirPods, Apple Watches, and MacBooks. Worth a quick browse if you still have a last-minute gift on your list."
     }
   ]
 }
