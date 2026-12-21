@@ -1,55 +1,62 @@
 {
-  "date": "2026-12-20",
-  "greeting": "Good morning, Rick! Grab your coffee and get ready for a big Sunday with Starship Flight 16 on deck.",
+  "date": "2026-12-21",
+  "greeting": "Good morning, Rick! Happy winter solstice and welcome to Christmas week down in Texas.",
   "items": [
     {
-      "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+      "title": "Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak (video)",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video",
       "source": "Space.com",
       "tag": "Big story",
-      "note": "SpaceX is targeting today for Starship Flight 16, featuring an ambitious double-catch attempt. Here is when the launch window opens and how to watch the livestream."
+      "note": "SpaceX called off yesterday's Starship Flight 16 launch attempt after spotting a fuel leak at the pad. Here is what happened and what comes next as they reset for the next try."
     },
     {
-      "title": "Apple says its Siri team is building the 'next generation of agents'",
-      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+      "title": "Don't miss the Ursid meteor shower peak overnight tonight! Here's what to expect",
+      "url": "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "The Ursid meteor shower peaks tonight as Earth crosses a comet debris stream. Step outside after dark for a great chance to catch some shooting stars."
+    },
+    {
+      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "New Apple job listings point to on-device AI agents being built by the Siri team for future iPhones. It is a clear look at where Apple plans to take Siri next."
+      "note": "Today is the absolute final deadline to file a claim for Apple's big class action settlement over delayed Siri features. Check to see if any of your past or current iPhones qualify before time runs out."
     },
     {
-      "title": "Tesla app gives Cybercab owners a Banish style drop off",
-      "url": "https://www.teslarati.com/tesla-app-cybercab-banish-drop-off/",
+      "title": "Tesla Cybercab riders recount police chase during their “robo-date”",
+      "url": "https://www.teslarati.com/tesla-cybercab-riders-police-chase/",
       "source": "Teslarati",
       "tag": "Cars",
-      "note": "The latest Tesla app update adds a clever drop-off flow for Cybercab that lets the car pull away and park itself after letting you out. Another neat step forward for robotaxi tech."
+      "note": "Passengers taking a ride in a Tesla Cybercab shared a wild story about how the autonomous vehicle calmly held its position during an unexpected police chase. It is a fascinating look at how robotaxis handle real world emergencies."
     },
     {
-      "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
-      "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
-      "source": "Engadget",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
       "tag": "AI",
-      "note": "Researchers used AI to identify the artist behind an unsigned 1808 sketchbook in under half an hour. A fun example of how AI tools are helping historians crack old puzzles."
+      "note": "A top venture capitalist is channeling his massive AI gains into building a persistent, science fiction inspired virtual world at home. It is a neat glimpse into how tech insiders are playing with the latest automation tools."
     },
     {
-      "title": "What drove 2026's extraordinary heat and storms? El Nino is only part of the answer.",
-      "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
-      "source": "Ars Technica",
-      "tag": "Science/Space",
-      "note": "Scientists are looking back at what made 2026's weather so extreme, from record heat to intense storms. It breaks down the biggest factors in plain English."
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "tag": "AI",
+      "note": "The Senate approved tighter rules on exporting advanced AI chips, a move that big chipmakers and tech investors are watching closely. It could reshape how US semiconductor companies sell overseas."
     },
     {
-      "title": "Hands-on: Anker's SmartTrack Card E40 lets you track your wallet with Find My",
-      "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
-      "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "Anker's slim new wallet tracker works right inside Apple's Find My app so you can locate a misplaced wallet from your iPhone. A practical everyday accessory if you want AirTag-style tracking without the bulk."
+      "title": "Million pound monster: Cat’s new 2,682 hp mining machine can move mountains",
+      "url": "https://electrek.co/2026/12/20/million-pound-monster-cats-new-2682-hp-mining-machine-can-move-mountains/",
+      "source": "Electrek",
+      "tag": "Cars",
+      "note": "Caterpillar just debuted a massive electric mining shovel right out of Irving, Texas, proving that heavy machinery is going zero emission in a big way. It is an absolute beast of a machine."
     },
     {
-      "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
-      "url": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
+      "title": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
+      "url": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
       "source": "9to5Mac",
       "tag": "Deals",
-      "note": "Final pre-Christmas markdowns are live on AirPods, Apple Watches, and MacBooks. Worth a quick browse if you still have a last-minute gift on your list."
+      "note": "If you are looking to treat yourself or a family member to some new Apple gear before the year ends, this roundup covers the best holiday discounts available right now."
     }
   ]
 }
