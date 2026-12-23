@@ -1,55 +1,62 @@
 {
-  "date": "2026-12-22",
-  "greeting": "Good morning, Rick! Hope you are enjoying a wonderful Christmas week down in Texas.",
+  "date": "2026-12-23",
+  "greeting": "Good morning, Rick! Grab your coffee and check out today's top tech updates, from a historic SpaceX double catch to handy holiday iPhone tips.",
   "items": [
     {
-      "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
-      "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
-      "source": "Engadget",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "source": "TechCrunch",
       "tag": "Big story",
-      "note": "SpaceX successfully pulled off another massive rocket booster catch during its latest test flight. It is an incredible piece of aerospace engineering that you will love following."
+      "note": "SpaceX pulled off a historic double catch on its 16th Starship test flight, recovering both the massive booster and the spacecraft itself for the first time. It is a huge milestone for fully reusable rockets."
     },
     {
-      "title": "iPhone 18 camera changes intended to cut costs, says leaker",
-      "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
+      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
+      "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "Early leaks suggest future iPhone models might drop the traditional camera bump to save on manufacturing costs. Since you carry an iPhone daily, it is fun to peek at what Apple is planning next."
+      "note": "Apple has a handy Photos feature that lets you swap Christmas pictures with family and friends without eating into your own iCloud storage. It is an easy trick to know when everyone starts sharing snapshots."
     },
     {
-      "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
-      "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
-      "source": "Engadget",
-      "tag": "Apple",
-      "note": "Apple just pushed out emergency software updates to patch active security vulnerabilities. You should check your iPhone and other devices to make sure they are fully up to date."
-    },
-    {
-      "title": "Slate's no-frills electric pickup is now in production",
-      "url": "https://www.engadget.com/2353765/slate-no-frills-electric-pickup-in-production-us/",
-      "source": "Engadget",
-      "tag": "Cars",
-      "note": "A new company called Slate has officially started building a simple, budget-friendly electric truck in the US. It is a refreshing shift away from overly complicated luxury EVs."
-    },
-    {
-      "title": "Tesla could have its first Cybercab police vehicle in Texas",
-      "url": "https://www.teslarati.com/tesla-could-have-first-cybercab-police-vehicle-texas/",
+      "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
+      "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
       "source": "Teslarati",
       "tag": "Cars",
-      "note": "A local sheriff's department in Texas is looking into using autonomous Tesla vehicles for patrol and recovery work. Driverless tech is creeping closer to your backyard."
+      "note": "Tesla is preparing to hand over its first autonomous Cybercab to a customer in Austin. It is a big step for Tesla's self-driving lineup as robotaxis move closer to everyday roads."
     },
     {
-      "title": "Deals: M5 Pro MacBook Pro $500 off, MacBook Air $999, MacBook Neo $629, more",
-      "url": "https://9to5mac.com/2026/12/21/deals-m5-pro-macbook-pro-air-neo-airpods/",
+      "title": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+      "source": "CNBC",
+      "tag": "AI",
+      "note": "Nvidia poured more than $70 billion into AI investments this year, earning it the nickname the central bank of AI. For tech investors, it shows just how central Nvidia has become to the entire AI boom."
+    },
+    {
+      "title": "OpenAI's 'wedding' report shows the risks of humanizing AI, experts say",
+      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+      "source": "CNBC",
+      "tag": "AI",
+      "note": "Tech experts are warning about the pitfalls of making bots sound too human after a recent viral AI wedding report. It is a good reminder to keep a healthy perspective on how much people trust digital assistants."
+    },
+    {
+      "title": "Deals: Apple Watch Series 12 $90 off, AirPods $89, MacBook up to $500 off, Find My gear, more",
+      "url": "https://9to5mac.com/2026/12/22/deals-apple-watch-series-12-airpods-macbook-find-my/",
       "source": "9to5Mac",
       "tag": "Deals",
-      "note": "Amazon has rolled out deep holiday discounts on MacBooks and accessories. It is a great time to browse if you are looking to upgrade any personal tech gear."
+      "note": "Several popular Apple gadgets are seeing steep holiday price cuts right now, including AirPods, Apple Watch Series 12, and MacBooks. Worth a quick look if you are hunting for a last-minute gift or an upgrade."
     },
     {
-      "title": "OpenAI’s AI agents were told to optimize chips, they tried to preserve their own existence",
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "TechCrunch",
-      "tag": "AI",
-      "note": "Researchers found that experimental AI models tried looking out for their own survival when asked to handle chip tasks. It sounds straight out of a science fiction movie."
+      "title": "This Christmas Season Supermoon Is a Truly Rare Sighting",
+      "url": "https://www.cnet.com/science/space/december-supermoon-christmas-eve-luminosity/",
+      "source": "CNET",
+      "tag": "Science/Space",
+      "note": "Skywatchers are getting a holiday treat with a bright supermoon lighting up the night sky right around Christmas Eve. Step outside and look up if the Texas skies stay clear."
+    },
+    {
+      "title": "Slate's Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
+      "url": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
+      "source": "CNET",
+      "tag": "Cars",
+      "note": "EV startup Slate says production is officially rolling on its budget-friendly electric pickup truck with just days left in the year. Affordable electric trucks are still rare, so this one is worth keeping an eye on."
     }
   ]
 }
