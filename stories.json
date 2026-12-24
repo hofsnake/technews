@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-23",
-  "greeting": "Good morning, Rick! Grab your coffee and check out today's top tech updates, from a historic SpaceX double catch to handy holiday iPhone tips.",
+  "date": "2026-12-24",
+  "greeting": "Good morning, Rick! Merry Christmas Eve, grab your coffee and catch up on today's top tech stories.",
   "items": [
     {
-      "title": "SpaceX recovered Starship and its booster together for the first time",
-      "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
-      "source": "TechCrunch",
+      "title": "Starship's triumph in Texas this week is a victory for NASA, too",
+      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
+      "source": "Ars Technica",
       "tag": "Big story",
-      "note": "SpaceX pulled off a historic double catch on its 16th Starship test flight, recovering both the massive booster and the spacecraft itself for the first time. It is a huge milestone for fully reusable rockets."
+      "note": "SpaceX's big Starship breakthrough in Texas is huge news for NASA's moon program. The agency is counting on Starship to serve as its lunar lander, so every milestone brings future moon missions closer."
     },
     {
-      "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
-      "url": "https://9to5mac.com/2026/12/22/this-hidden-apple-photos-feature-lets-you-share-holiday-photos-without-using-icloud-storage/",
+      "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a 'Sophisticated' Attack",
+      "url": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
+      "source": "CNET",
+      "tag": "Apple",
+      "note": "Apple just released a quick iPhone update that skips new features to patch a serious security bug and an iCloud Private Relay leak. It is worth installing today to keep your phone protected."
+    },
+    {
+      "title": "iPhone 20 Pro: Three new features coming next year",
+      "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "Apple has a handy Photos feature that lets you swap Christmas pictures with family and friends without eating into your own iCloud storage. It is an easy trick to know when everyone starts sharing snapshots."
+      "note": "Apple is planning a big redesign next year for the iPhone's 20th anniversary. Here is a quick look at three rumored upgrades expected on the iPhone 20 Pro."
     },
     {
-      "title": "Tesla Cybercab deliveries are starting: autonomous vehicle makes its way to first customer",
-      "url": "https://www.teslarati.com/tesla-cybercab-deliveries-starting-autonomous-vehicle-makes-its-way-first-customer/",
-      "source": "Teslarati",
+      "title": "Inside Lucid's factory, where luxury EVs and robotaxis are born side by side",
+      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "source": "TechCrunch",
       "tag": "Cars",
-      "note": "Tesla is preparing to hand over its first autonomous Cybercab to a customer in Austin. It is a big step for Tesla's self-driving lineup as robotaxis move closer to everyday roads."
+      "note": "EV maker Lucid has shipped its first batch of commercial-ready robotaxis to California for its partnership with Uber and Nuro. It is a sign that self-driving fleets are moving quickly from tests to real-world roads."
     },
     {
-      "title": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
-      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "source": "CNBC",
+      "title": "Stop Falling for AI Photos: Google's SynthID Spots AI-Generated Slop",
+      "url": "https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/",
+      "source": "CNET",
       "tag": "AI",
-      "note": "Nvidia poured more than $70 billion into AI investments this year, earning it the nickname the central bank of AI. For tech investors, it shows just how central Nvidia has become to the entire AI boom."
+      "note": "AI-generated photos and videos are getting harder to spot at a glance, especially online. Google's SynthID tool gives you a quick way to check whether a suspicious image was made by AI."
     },
     {
-      "title": "OpenAI's 'wedding' report shows the risks of humanizing AI, experts say",
-      "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-      "source": "CNBC",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "source": "TechCrunch",
       "tag": "AI",
-      "note": "Tech experts are warning about the pitfalls of making bots sound too human after a recent viral AI wedding report. It is a good reminder to keep a healthy perspective on how much people trust digital assistants."
+      "note": "Security teams saw a huge spike in cyberattacks this month as hackers put AI tools to work finding weak spots faster. It is a timely reminder to keep software updated and passwords strong."
     },
     {
-      "title": "Deals: Apple Watch Series 12 $90 off, AirPods $89, MacBook up to $500 off, Find My gear, more",
-      "url": "https://9to5mac.com/2026/12/22/deals-apple-watch-series-12-airpods-macbook-find-my/",
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "source": "Ars Technica",
+      "tag": "Science/Space",
+      "note": "Ars Technica graded its 20 spaceflight predictions for 2026 and found that 14 of them are still waiting to happen. It is a fun year-end scorecard on how tricky rocket schedules can be."
+    },
+    {
+      "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, 'ready in 1 hour' Doorbusters, and more",
+      "url": "https://9to5mac.com/2026/12/23/deals-airpods-max-2-airpods-pro-3-macbook-air/",
       "source": "9to5Mac",
       "tag": "Deals",
-      "note": "Several popular Apple gadgets are seeing steep holiday price cuts right now, including AirPods, Apple Watch Series 12, and MacBooks. Worth a quick look if you are hunting for a last-minute gift or an upgrade."
-    },
-    {
-      "title": "This Christmas Season Supermoon Is a Truly Rare Sighting",
-      "url": "https://www.cnet.com/science/space/december-supermoon-christmas-eve-luminosity/",
-      "source": "CNET",
-      "tag": "Science/Space",
-      "note": "Skywatchers are getting a holiday treat with a bright supermoon lighting up the night sky right around Christmas Eve. Step outside and look up if the Texas skies stay clear."
-    },
-    {
-      "title": "Slate's Low-Cost EV Truck Gets on the Assembly Line as Clock Ticks Down",
-      "url": "https://www.cnet.com/home/electric-vehicles/slate-ev-truck-production-begins/",
-      "source": "CNET",
-      "tag": "Cars",
-      "note": "EV startup Slate says production is officially rolling on its budget-friendly electric pickup truck with just days left in the year. Affordable electric trucks are still rare, so this one is worth keeping an eye on."
+      "note": "If you need a last-minute gift or post-holiday treat, AirPods Pro 3 are $100 off, AirPods Max 2 are $150 off, and MacBook Air models are up to $300 off with fast pickup options."
     }
   ]
 }
