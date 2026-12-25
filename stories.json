@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-24",
-  "greeting": "Good morning, Rick! Merry Christmas Eve, grab your coffee and catch up on today's top tech stories.",
+  "date": "2026-12-25",
+  "greeting": "Merry Christmas, Rick! Grab a warm cup of coffee and enjoy a peaceful look at today's top tech stories.",
   "items": [
     {
-      "title": "Starship's triumph in Texas this week is a victory for NASA, too",
-      "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-      "source": "Ars Technica",
+      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix, hit snag with stuck fluid line",
+      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+      "source": "Space.com",
       "tag": "Big story",
-      "note": "SpaceX's big Starship breakthrough in Texas is huge news for NASA's moon program. The agency is counting on Starship to serve as its lunar lander, so every milestone brings future moon missions closer."
+      "note": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk stepped outside the International Space Station on Christmas Eve to start replacing a failed coolant pump. A stubborn fluid line forced them to pause part of the repair, and mission control is working on the next step."
     },
     {
-      "title": "Update Your iPhone Now: iOS 27.3.1 Patches a Flaw Linked to a 'Sophisticated' Attack",
-      "url": "https://www.cnet.com/tech/services-and-software/ios-27-3-1-update-fixes/",
-      "source": "CNET",
-      "tag": "Apple",
-      "note": "Apple just released a quick iPhone update that skips new features to patch a serious security bug and an iCloud Private Relay leak. It is worth installing today to keep your phone protected."
+      "title": "4 New Tesla Models Making Their Debut in 2027",
+      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "source": "Engadget",
+      "tag": "Cars",
+      "note": "Engadget rounds up four Tesla vehicles arriving next year, including the Cybercab, a revised Model 3, the Model Y L, and the final run for the Cybertruck. It is a quick look at where Tesla is placing its biggest bets for 2027."
     },
     {
-      "title": "iPhone 20 Pro: Three new features coming next year",
-      "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year/",
+      "title": "iOS 27 added a handy iCloud Photos feature that's perfect for the holidays",
+      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "Apple is planning a big redesign next year for the iPhone's 20th anniversary. Here is a quick look at three rumored upgrades expected on the iPhone 20 Pro."
+      "note": "A new Sync Immediately setting in iOS 27 lets your iPhone upload new photos and videos to iCloud right away instead of waiting until nighttime. It is an easy switch to turn on if you are snapping lots of family Christmas photos today."
     },
     {
-      "title": "Inside Lucid's factory, where luxury EVs and robotaxis are born side by side",
-      "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+      "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
+      "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/",
+      "source": "MacRumors",
+      "tag": "Apple",
+      "note": "If an Apple gift card turned up in your stocking today, MacRumors put together ten practical ideas for spending around fifty dollars. The list covers useful iPhone accessories, apps, and services that stretch a gift card further."
+    },
+    {
+      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
+      "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
+      "source": "9to5Mac",
+      "tag": "Apple",
+      "note": "A 9to5Mac writer shares why a budget-friendly set of Matter smart plugs has stayed reliable in Apple Home for over a year. If you are thinking about replacing finicky old plugs around the house, it is a handy real-world recommendation."
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
       "source": "TechCrunch",
-      "tag": "Cars",
-      "note": "EV maker Lucid has shipped its first batch of commercial-ready robotaxis to California for its partnership with Uber and Nuro. It is a sign that self-driving fleets are moving quickly from tests to real-world roads."
-    },
-    {
-      "title": "Stop Falling for AI Photos: Google's SynthID Spots AI-Generated Slop",
-      "url": "https://www.cnet.com/tech/services-and-software/google-synthid-tool-spots-ai-fake-photos-and-video/",
-      "source": "CNET",
       "tag": "AI",
-      "note": "AI-generated photos and videos are getting harder to spot at a glance, especially online. Google's SynthID tool gives you a quick way to check whether a suspicious image was made by AI."
+      "note": "The well-liked task app Things now connects directly to ChatGPT and Claude. You can ask an AI assistant to add tasks, organize projects, and tidy up your daily schedule without typing everything by hand."
     },
     {
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "tag": "AI",
-      "note": "Security teams saw a huge spike in cyberattacks this month as hackers put AI tools to work finding weak spots faster. It is a timely reminder to keep software updated and passwords strong."
-    },
-    {
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
       "source": "Ars Technica",
       "tag": "Science/Space",
-      "note": "Ars Technica graded its 20 spaceflight predictions for 2026 and found that 14 of them are still waiting to happen. It is a fun year-end scorecard on how tricky rocket schedules can be."
+      "note": "Scientists used a spacecraft to study Earth from afar as a test case for spotting liquid water on distant worlds. Watching how sunlight reflects off our own oceans helps astronomers know what to look for around other stars."
     },
     {
-      "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, 'ready in 1 hour' Doorbusters, and more",
-      "url": "https://9to5mac.com/2026/12/23/deals-airpods-max-2-airpods-pro-3-macbook-air/",
-      "source": "9to5Mac",
+      "title": "Amazon launches giant Winter Sale: Last-minute holiday offers, Apple, and more",
+      "url": "https://9to5toys.com/2026/12/25/amazon-launches-giant-winter-sale/",
+      "source": "9to5Toys",
       "tag": "Deals",
-      "note": "If you need a last-minute gift or post-holiday treat, AirPods Pro 3 are $100 off, AirPods Max 2 are $150 off, and MacBook Air models are up to $300 off with fast pickup options."
+      "note": "Amazon kicked off its post-holiday Winter Sale with discounts across Apple gear, everyday tech, and accessories. It is a good place to browse if you have Christmas gift cards to put to work."
     }
   ]
 }
