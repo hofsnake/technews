@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-25",
-  "greeting": "Merry Christmas, Rick! Grab a warm cup of coffee and enjoy a peaceful look at today's top tech stories.",
+  "date": "2026-12-26",
+  "greeting": "Good morning, Rick! Hope you are having a relaxing Saturday after Christmas.",
   "items": [
     {
-      "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix, hit snag with stuck fluid line",
-      "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-      "source": "Space.com",
+      "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
+      "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+      "source": "Teslarati",
       "tag": "Big story",
-      "note": "NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk stepped outside the International Space Station on Christmas Eve to start replacing a failed coolant pump. A stubborn fluid line forced them to pause part of the repair, and mission control is working on the next step."
+      "note": "Japan is dropping steering wheel and pedal requirements for driverless cars starting December 27, opening the door for Tesla's Cybercab. It is a big milestone for robotaxis overseas."
     },
     {
-      "title": "4 New Tesla Models Making Their Debut in 2027",
-      "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
-      "source": "Engadget",
-      "tag": "Cars",
-      "note": "Engadget rounds up four Tesla vehicles arriving next year, including the Cybercab, a revised Model 3, the Model Y L, and the final run for the Cybertruck. It is a quick look at where Tesla is placing its biggest bets for 2027."
-    },
-    {
-      "title": "iOS 27 added a handy iCloud Photos feature that's perfect for the holidays",
-      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
+      "title": "Walmart's Apple Pay rollout is back on track for online shoppers",
+      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "A new Sync Immediately setting in iOS 27 lets your iPhone upload new photos and videos to iCloud right away instead of waiting until nighttime. It is an easy switch to turn on if you are snapping lots of family Christmas photos today."
+      "note": "Apple Pay is showing up again for Walmart online shoppers after disappearing briefly last month. Walmart plans to roll it out more broadly early next year."
     },
     {
-      "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
-      "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/",
-      "source": "MacRumors",
-      "tag": "Apple",
-      "note": "If an Apple gift card turned up in your stocking today, MacRumors put together ten practical ideas for spending around fifty dollars. The list covers useful iPhone accessories, apps, and services that stretch a gift card further."
-    },
-    {
-      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
-      "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
+      "title": "What the App Store reveals about how people spent Christmas Day",
+      "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "A 9to5Mac writer shares why a budget-friendly set of Matter smart plugs has stayed reliable in Apple Home for over a year. If you are thinking about replacing finicky old plugs around the house, it is a handy real-world recommendation."
+      "note": "Christmas Day App Store download charts offer a fun glimpse at the gadgets people unwrapped and the games families played together. Since so many gifts need a companion app, the top charts tell the story."
     },
     {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "tag": "AI",
-      "note": "The well-liked task app Things now connects directly to ChatGPT and Claude. You can ask an AI assistant to add tasks, organize projects, and tidy up your daily schedule without typing everything by hand."
-    },
-    {
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "source": "Ars Technica",
-      "tag": "Science/Space",
-      "note": "Scientists used a spacecraft to study Earth from afar as a test case for spotting liquid water on distant worlds. Watching how sunlight reflects off our own oceans helps astronomers know what to look for around other stars."
-    },
-    {
-      "title": "Amazon launches giant Winter Sale: Last-minute holiday offers, Apple, and more",
-      "url": "https://9to5toys.com/2026/12/25/amazon-launches-giant-winter-sale/",
+      "title": "End of year clearance deals hit Apple Watch Ultra 3 from $499 ($300 off)",
+      "url": "https://9to5toys.com/2026/12/26/end-year-clearance-deals-apple-watch-ultra-3/",
       "source": "9to5Toys",
       "tag": "Deals",
-      "note": "Amazon kicked off its post-holiday Winter Sale with discounts across Apple gear, everyday tech, and accessories. It is a good place to browse if you have Christmas gift cards to put to work."
+      "note": "Best Buy's year-end clearance sale knocked $300 off the Apple Watch Ultra 3, bringing it down to $499. That is a notable drop if you or someone in the family has been eyeing one."
+    },
+    {
+      "title": "Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe",
+      "url": "https://www.cnet.com/tech/services-and-software/follow-these-8-tips-from-security-experts-to-stay-safe-when-using-ai-chatbots/",
+      "source": "CNET",
+      "tag": "AI",
+      "note": "AI chatbots are handy for everyday tasks, which makes it easy to overshare without thinking. Security experts walk through eight simple habits to keep your personal details private."
+    },
+    {
+      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "source": "CNBC Tech",
+      "tag": "AI",
+      "note": "AI is helping scammers and hackers move faster, though most break-ins still rely on familiar tricks like stolen passwords and phishing. It is a good reminder to stay sharp with logins and suspicious links."
+    },
+    {
+      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
+      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "If skies are clear tonight, step outside to catch the waxing moon, bright Jupiter, and Mars lining up in the constellation Leo. Even a quick look with the naked eye or binoculars should be worth it."
+    },
+    {
+      "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "The James Webb Space Telescope just marked five years since its Christmas Day launch in 2021. This roundup highlights five of the biggest discoveries it has made so far."
     }
   ]
 }
