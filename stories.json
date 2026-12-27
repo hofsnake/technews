@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-26",
-  "greeting": "Good morning, Rick! Hope you are having a relaxing Saturday after Christmas.",
+  "date": "2026-12-27",
+  "greeting": "Good morning, Rick! Grab a hot cup of coffee and enjoy a relaxing look at Sunday's top tech stories.",
   "items": [
     {
-      "title": "Tesla Cybercab clears a key regulatory hurdle as Japan drops steering wheel requirements",
-      "url": "https://www.teslarati.com/japan-driverless-car-rules-tesla-cybercab/",
+      "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
+      "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
       "source": "Teslarati",
       "tag": "Big story",
-      "note": "Japan is dropping steering wheel and pedal requirements for driverless cars starting December 27, opening the door for Tesla's Cybercab. It is a big milestone for robotaxis overseas."
+      "note": "Tesla's new Full Self-Driving update (v15.2) lets you talk to Grok in the car like you would a professional chauffeur, and it now knows which way to face when parking in your garage. A fun peek at AI riding shotgun in everyday driving."
     },
     {
-      "title": "Walmart's Apple Pay rollout is back on track for online shoppers",
-      "url": "https://9to5mac.com/2026/12/25/walmart-apple-pay-online-rollout-early-2027/",
+      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
+      "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "Apple Pay is showing up again for Walmart online shoppers after disappearing briefly last month. Walmart plans to roll it out more broadly early next year."
+      "note": "Apple released its first touchscreen MacBook Pro this fall, after years of saying it never would. 9to5Mac looks at when the rest of the Mac lineup might get touch too."
     },
     {
-      "title": "What the App Store reveals about how people spent Christmas Day",
-      "url": "https://9to5mac.com/2026/12/25/christmas-day-app-store-charts-2026/",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "tag": "AI",
+      "note": "A new study reveals that popular artificial intelligence chatbots often cave and change correct medical advice if a user argues with them. It is a good reminder to take bot advice with a heavy grain of salt."
+    },
+    {
+      "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
+      "url": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+      "source": "Teslarati",
+      "tag": "Cars",
+      "note": "A new Tap to Go feature in Tesla's FSD v15.2 lets drivers pick their exact Supercharger stall right from the car screen. A first look video shows it in action at a charging stop in Pennsylvania."
+    },
+    {
+      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
+      "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "The first full moon of 2027, the Wolf Moon, arrives January 22 and is the last of three supermoons in a row. Here is when and where to look for the best view."
+    },
+    {
+      "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
+      "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
+      "source": "Teslarati",
+      "tag": "Fun",
+      "note": "Elon Musk says SpaceX will give 2 shares to every child whose Trump Account was claimed after last week's first round. No date yet, but it is a fun one to watch if you follow SpaceX stock."
+    },
+    {
+      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
       "source": "9to5Mac",
       "tag": "Apple",
-      "note": "Christmas Day App Store download charts offer a fun glimpse at the gadgets people unwrapped and the games families played together. Since so many gifts need a companion app, the top charts tell the story."
+      "note": "Belkin has two new iPhone battery packs, including a MagSafe one, that use semi solid state batteries and weigh noticeably less than usual. Handy for keeping your phone charged on the go."
     },
     {
-      "title": "End of year clearance deals hit Apple Watch Ultra 3 from $499 ($300 off)",
-      "url": "https://9to5toys.com/2026/12/26/end-year-clearance-deals-apple-watch-ultra-3/",
-      "source": "9to5Toys",
-      "tag": "Deals",
-      "note": "Best Buy's year-end clearance sale knocked $300 off the Apple Watch Ultra 3, bringing it down to $499. That is a notable drop if you or someone in the family has been eyeing one."
-    },
-    {
-      "title": "Using AI Every Day? These 8 Privacy Tips Can Help Keep Your Data Safe",
-      "url": "https://www.cnet.com/tech/services-and-software/follow-these-8-tips-from-security-experts-to-stay-safe-when-using-ai-chatbots/",
-      "source": "CNET",
-      "tag": "AI",
-      "note": "AI chatbots are handy for everyday tasks, which makes it easy to overshare without thinking. Security experts walk through eight simple habits to keep your personal details private."
-    },
-    {
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "source": "CNBC Tech",
-      "tag": "AI",
-      "note": "AI is helping scammers and hackers move faster, though most break-ins still rely on familiar tricks like stolen passwords and phishing. It is a good reminder to stay sharp with logins and suspicious links."
-    },
-    {
-      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
-      "url": "https://www.space.com/stargazing/dont-miss-the-moon-jupiter-and-mars-complete-a-stunning-celestial-lineup-on-dec-26-27",
+      "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
+      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
       "source": "Space.com",
       "tag": "Science/Space",
-      "note": "If skies are clear tonight, step outside to catch the waxing moon, bright Jupiter, and Mars lining up in the constellation Leo. Even a quick look with the naked eye or binoculars should be worth it."
-    },
-    {
-      "title": "5 years of the James Webb Space Telescope! See 5 cosmic gifts NASA's flagship space telescope has given astronomers",
-      "url": "https://www.space.com/astronomy/james-webb-space-telescope/5-years-of-the-james-webb-space-telescope-see-5-cosmic-gifts-nasas-flagship-space-telescope-has-given-astronomers",
-      "source": "Space.com",
-      "tag": "Science/Space",
-      "note": "The James Webb Space Telescope just marked five years since its Christmas Day launch in 2021. This roundup highlights five of the biggest discoveries it has made so far."
+      "note": "On this day in 1974 the Soviet Union launched Salyut 4, a space station about the size of a school bus. A quick, fun trip back in space history."
     }
   ]
 }
