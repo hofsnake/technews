@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-27",
-  "greeting": "Good morning, Rick! Grab a hot cup of coffee and enjoy a relaxing look at Sunday's top tech stories.",
+  "date": "2026-12-28",
+  "greeting": "Good morning, Rick! Grab your coffee and check out the latest tech updates to kick off your Monday morning.",
   "items": [
     {
-      "title": "Tesla FSD turns Grok into a professional chauffeur and adds garage orientation",
-      "url": "https://www.teslarati.com/tesla-grok-professional-chauffeur-garage-orientation/",
-      "source": "Teslarati",
+      "title": "NASA is rolling out short stack Artemis III SLS rocket to launch pad today. Watch it live",
+      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "source": "Space.com",
       "tag": "Big story",
-      "note": "Tesla's new Full Self-Driving update (v15.2) lets you talk to Grok in the car like you would a professional chauffeur, and it now knows which way to face when parking in your garage. A fun peek at AI riding shotgun in everyday driving."
+      "note": "NASA is moving its Artemis III moon rocket to the launch pad today for crucial fueling tests. It is always exciting to watch America take another step toward returning astronauts to the lunar surface."
     },
     {
-      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
-      "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
-      "source": "9to5Mac",
+      "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
+      "url": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/",
+      "source": "MacRumors",
       "tag": "Apple",
-      "note": "Apple released its first touchscreen MacBook Pro this fall, after years of saying it never would. 9to5Mac looks at when the rest of the Mac lineup might get touch too."
+      "note": "If you noticed your iPhone calendar already jumping ahead to the first week of next year, you are not seeing things. Apple's default settings handle year boundaries based on the first full week, which might catch you by surprise."
     },
     {
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch",
-      "tag": "AI",
-      "note": "A new study reveals that popular artificial intelligence chatbots often cave and change correct medical advice if a user argues with them. It is a good reminder to take bot advice with a heavy grain of salt."
-    },
-    {
-      "title": "Tesla Tap to Go first look shows drivers picking a Supercharger stall",
-      "url": "https://www.teslarati.com/tesla-tap-to-go-supercharger-first-look/",
+      "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk's car sharing pitch",
+      "url": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
       "source": "Teslarati",
       "tag": "Cars",
-      "note": "A new Tap to Go feature in Tesla's FSD v15.2 lets drivers pick their exact Supercharger stall right from the car screen. A first look video shows it in action at a charging stop in Pennsylvania."
+      "note": "A new video shows a Cybercab driving away completely on its own to handle charging tasks. It gives a clear look at how autonomous vehicle sharing and maintenance might actually work in the near future."
     },
     {
-      "title": "January full moon 2027: When, where and how to see the Wolf Moon",
-      "url": "https://www.space.com/stargazing/january-full-moon-2027-when-where-and-how-to-see-the-wolf-moon",
+      "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
+      "url": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
       "source": "Space.com",
       "tag": "Science/Space",
-      "note": "The first full moon of 2027, the Wolf Moon, arrives January 22 and is the last of three supermoons in a row. Here is when and where to look for the best view."
+      "note": "Astronomers are wrapping up a massive year studying the mysterious ancient galaxies found by the James Webb Space Telescope. These tiny red objects continue to challenge what scientists thought they knew about the early universe."
     },
     {
-      "title": "SpaceX Trump Accounts get a second wave of 2 share transfers, Musk says",
-      "url": "https://www.teslarati.com/spacex-trump-accounts-two-shares-transfer/",
-      "source": "Teslarati",
-      "tag": "Fun",
-      "note": "Elon Musk says SpaceX will give 2 shares to every child whose Trump Account was claimed after last week's first round. No date yet, but it is a fun one to watch if you follow SpaceX stock."
+      "title": "Let AI create your New Year's Eve travel plans",
+      "url": "https://www.cnet.com/tech/services-and-software/how-to-ai-travel-planner-new-year/",
+      "source": "CNET",
+      "tag": "AI",
+      "note": "CNET walks through how to use AI chatbots to plan a New Year's trip, from finding things to do to building a day by day schedule. Handy if you and Jen want ideas for the holiday."
     },
     {
-      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
-      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4",
+      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+      "source": "Electrek",
+      "tag": "Cars",
+      "note": "BMW's upcoming electric M3 prototype is turning heads on the track by beating dedicated gas race cars in speed tests. Electric performance keeps pushing the envelope for what sports sedans can do."
+    },
+    {
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "source": "CNBC",
+      "tag": "AI",
+      "note": "Singapore filed criminal charges against a company tied to moving about $162 million worth of Nvidia AI servers. It shows how tightly the world is watching where Nvidia's chips end up, which matters for anyone following the stock."
+    },
+    {
+      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
+      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
       "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "Belkin has two new iPhone battery packs, including a MagSafe one, that use semi solid state batteries and weigh noticeably less than usual. Handy for keeping your phone charged on the go."
-    },
-    {
-      "title": "On this day in space! Dec. 26, 1974: The Soviet Union launches the Salyut 4 space station into orbit",
-      "url": "https://www.space.com/space-exploration/on-this-day-in-space-december-26-2026",
-      "source": "Space.com",
-      "tag": "Science/Space",
-      "note": "On this day in 1974 the Soviet Union launched Salyut 4, a space station about the size of a school bus. A quick, fun trip back in space history."
+      "tag": "Fun",
+      "note": "Apple released a fresh set of colorful New Year wallpapers featuring traditional Daruma designs for your devices. You can download them for free right now without waiting for any official store promotions."
     }
   ]
 }
