@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-28",
-  "greeting": "Good morning, Rick! Grab your coffee and check out the latest tech updates to kick off your Monday morning.",
+  "date": "2026-12-29",
+  "greeting": "Good morning, Rick! Grab your coffee and check out today's top tech updates, from handy Apple gear discounts to the latest space missions.",
   "items": [
     {
-      "title": "NASA is rolling out short stack Artemis III SLS rocket to launch pad today. Watch it live",
-      "url": "https://www.space.com/space-exploration/artemis/nasa-is-rolling-out-short-stack-artemis-iii-sls-rocket-to-launch-pad-today-watch-it-live",
+      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS spacewalk today",
+      "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
       "source": "Space.com",
       "tag": "Big story",
-      "note": "NASA is moving its Artemis III moon rocket to the launch pad today for crucial fueling tests. It is always exciting to watch America take another step toward returning astronauts to the lunar surface."
+      "note": "Two astronauts are stepping outside the International Space Station today to wrap up repairs on a failed coolant pump. It is always fascinating to watch real-time space maintenance."
     },
     {
-      "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
-      "url": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/",
+      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
+      "url": "https://www.macrumors.com/2026/12/28/new-year-apple-watch-series-12/",
       "source": "MacRumors",
       "tag": "Apple",
-      "note": "If you noticed your iPhone calendar already jumping ahead to the first week of next year, you are not seeing things. Apple's default settings handle year boundaries based on the first full week, which might catch you by surprise."
+      "note": "If you are looking at health goals for the upcoming year, Amazon has marked down the Apple Watch Series 12 by $100. It is a solid discount if you want to track your daily walks and fitness."
     },
     {
-      "title": "Tesla Cybercab owner shows the car driving off solo, hinting at Musk's car sharing pitch",
-      "url": "https://www.teslarati.com/tesla-cybercab-owner-drives-off-alone/",
-      "source": "Teslarati",
-      "tag": "Cars",
-      "note": "A new video shows a Cybercab driving away completely on its own to handle charging tasks. It gives a clear look at how autonomous vehicle sharing and maintenance might actually work in the near future."
-    },
-    {
-      "title": "2026: The year of the James Webb Space Telescope's Little Red Dots",
-      "url": "https://www.space.com/astronomy/james-webb-space-telescope/2026-the-year-of-the-james-webb-space-telescopes-little-red-dots",
-      "source": "Space.com",
-      "tag": "Science/Space",
-      "note": "Astronomers are wrapping up a massive year studying the mysterious ancient galaxies found by the James Webb Space Telescope. These tiny red objects continue to challenge what scientists thought they knew about the early universe."
-    },
-    {
-      "title": "Let AI create your New Year's Eve travel plans",
-      "url": "https://www.cnet.com/tech/services-and-software/how-to-ai-travel-planner-new-year/",
-      "source": "CNET",
+      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source": "9to5Mac",
       "tag": "AI",
-      "note": "CNET walks through how to use AI chatbots to plan a New Year's trip, from finding things to do to building a day by day schedule. Handy if you and Jen want ideas for the holiday."
+      "note": "OpenAI added live app previews to its cloud tools, letting you describe an app idea on your phone and see it built. It is a neat look at how regular folks can experiment with software creation."
     },
     {
-      "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4",
-      "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video/",
+      "title": "Tesla needs 483,900 Q4 deliveries to match its 2023 record",
+      "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
       "source": "Electrek",
       "tag": "Cars",
-      "note": "BMW's upcoming electric M3 prototype is turning heads on the track by beating dedicated gas race cars in speed tests. Electric performance keeps pushing the envelope for what sports sedans can do."
+      "note": "Tesla has to deliver about 483,900 cars this quarter just to tie its best year ever, and Wall Street expects it to fall a little short. Worth watching for TSLA holders when the numbers drop in early January."
     },
     {
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "source": "CNBC",
-      "tag": "AI",
-      "note": "Singapore filed criminal charges against a company tied to moving about $162 million worth of Nvidia AI servers. It shows how tightly the world is watching where Nvidia's chips end up, which matters for anyone following the stock."
+      "title": "The top 10 astronomical discoveries of 2026",
+      "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "Take a look back at the biggest space discoveries from the past year, from distant exoplanets to massive galaxy mergers. It is a great read for anyone who enjoys keeping up with astronomy."
     },
     {
-      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-      "source": "9to5Mac",
+      "title": "Anker's Apple-like Dynamic 65W Nano Charger is iPhone 18 Pro/Duo-ready at just $16",
+      "url": "https://9to5toys.com/2026/12/28/ankers-apple-dynamic-65w-nano-charger-iphone-duo/",
+      "source": "9to5Toys",
+      "tag": "Deals",
+      "note": "Anker's compact 65W wall charger is down to just $16, about 38% off. A handy, cheap way to fast charge your iPhone or a laptop."
+    },
+    {
+      "title": "MotorTrend slaps Tesla FSD with addiction warning",
+      "url": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
+      "source": "Teslarati",
+      "tag": "Cars",
+      "note": "MotorTrend's Ed Loh says he got hooked on Tesla's Full Self Driving after putting 8,000 miles on a Model Y. A fun read on how fast people get used to letting the car drive."
+    },
+    {
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "source": "Ars Technica",
       "tag": "Fun",
-      "note": "Apple released a fresh set of colorful New Year wallpapers featuring traditional Daruma designs for your devices. You can download them for free right now without waiting for any official store promotions."
+      "note": "In a truly wild science experiment, researchers actually managed to turn fish cells into working lasers. It sounds like something straight out of a science fiction movie."
     }
   ]
 }
