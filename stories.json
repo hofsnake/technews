@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-29",
-  "greeting": "Good morning, Rick! Grab your coffee and check out today's top tech updates, from handy Apple gear discounts to the latest space missions.",
+  "date": "2026-12-30",
+  "greeting": "Good morning, Rick! Grab your coffee and check out the top tech headlines to wrap up 2026.",
   "items": [
     {
-      "title": "Watch live as 2 astronauts finish coolant pump fix on ISS spacewalk today",
-      "url": "https://www.space.com/space-exploration/international-space-station/watch-live-as-2-astronauts-finish-coolant-pump-fix-on-iss-spacewalk-today",
+      "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
       "source": "Space.com",
       "tag": "Big story",
-      "note": "Two astronauts are stepping outside the International Space Station today to wrap up repairs on a failed coolant pump. It is always fascinating to watch real-time space maintenance."
+      "note": "SpaceX made big strides with its Starship megarocket this year, but the twist is it now makes more money from AI than from rockets and satellites combined. A fun year in review if you follow SpaceX as an investor."
     },
     {
-      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
-      "url": "https://www.macrumors.com/2026/12/28/new-year-apple-watch-series-12/",
+      "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+      "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
       "source": "MacRumors",
       "tag": "Apple",
-      "note": "If you are looking at health goals for the upcoming year, Amazon has marked down the Apple Watch Series 12 by $100. It is a solid discount if you want to track your daily walks and fitness."
+      "note": "Early leaks suggest Apple is planning a slightly smaller footprint for its future Pro model. Since you carry an iPhone daily, keeping an eye on how the hardware size shifts is always interesting."
     },
     {
-      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
-      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
-      "source": "9to5Mac",
+      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+      "source": "MacRumors",
       "tag": "AI",
-      "note": "OpenAI added live app previews to its cloud tools, letting you describe an app idea on your phone and see it built. It is a neat look at how regular folks can experiment with software creation."
+      "note": "Anthropic quietly tested device scanning code in its Claude desktop app, and pulled it after users called it spyware. A good reminder to keep an eye on what apps collect from your computer."
     },
     {
-      "title": "Tesla needs 483,900 Q4 deliveries to match its 2023 record",
-      "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/",
-      "source": "Electrek",
-      "tag": "Cars",
-      "note": "Tesla has to deliver about 483,900 cars this quarter just to tie its best year ever, and Wall Street expects it to fall a little short. Worth watching for TSLA holders when the numbers drop in early January."
-    },
-    {
-      "title": "The top 10 astronomical discoveries of 2026",
-      "url": "https://www.space.com/astronomy/the-top-10-astronomical-discoveries-of-2026",
-      "source": "Space.com",
-      "tag": "Science/Space",
-      "note": "Take a look back at the biggest space discoveries from the past year, from distant exoplanets to massive galaxy mergers. It is a great read for anyone who enjoys keeping up with astronomy."
-    },
-    {
-      "title": "Anker's Apple-like Dynamic 65W Nano Charger is iPhone 18 Pro/Duo-ready at just $16",
-      "url": "https://9to5toys.com/2026/12/28/ankers-apple-dynamic-65w-nano-charger-iphone-duo/",
-      "source": "9to5Toys",
-      "tag": "Deals",
-      "note": "Anker's compact 65W wall charger is down to just $16, about 38% off. A handy, cheap way to fast charge your iPhone or a laptop."
-    },
-    {
-      "title": "MotorTrend slaps Tesla FSD with addiction warning",
-      "url": "https://www.teslarati.com/motortrend-ed-loh-tesla-fsd-model-y/",
+      "title": "Tesla FSD is getting a home charger destination option",
+      "url": "https://www.teslarati.com/tesla-fsd-home-charger-option/",
       "source": "Teslarati",
       "tag": "Cars",
-      "note": "MotorTrend's Ed Loh says he got hooked on Tesla's Full Self Driving after putting 8,000 miles on a Model Y. A fun read on how fast people get used to letting the car drive."
+      "note": "Tesla is working on an update to let Full Self-Driving navigate directly to your home charger. That should make pulling into the driveway and plugging in even more seamless."
     },
     {
-      "title": "Scientists turned fish cells into lasers",
-      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-      "source": "Ars Technica",
-      "tag": "Fun",
-      "note": "In a truly wild science experiment, researchers actually managed to turn fish cells into working lasers. It sounds like something straight out of a science fiction movie."
+      "title": "From Hubble to Roman to Webb, 2026 was the year of the space telescope",
+      "url": "https://www.space.com/astronomy/from-hubble-to-roman-to-webb-2026-was-the-year-of-the-space-telescope",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "A great retrospective on how orbital telescopes like Webb and Hubble captured breathtaking views of the universe this year. You will love seeing what these instruments accomplished."
+    },
+    {
+      "title": "Lucid is offering up to $16,000 off the Gravity, but these EV deals won't return in 2027",
+      "url": "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027/",
+      "source": "Electrek",
+      "tag": "Deals",
+      "note": "Lucid is slashing prices on its electric SUV by up to sixteen thousand dollars before current incentives expire. It is one of the largest luxury EV discounts available right now."
+    },
+    {
+      "title": "Google says a hacker stole code from two of its Gemini AI models",
+      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "source": "Engadget",
+      "tag": "AI",
+      "note": "Google revealed that a cyber intrusion compromised source code for a couple of its Gemini AI models. Major tech security breaches like this highlight ongoing digital defense challenges."
+    },
+    {
+      "title": "Got a new Apple device for Christmas? Don't miss this Apple One offer",
+      "url": "https://9to5mac.com/2026/12/29/apple-one-offer-new-iphone-ipad-mac/",
+      "source": "9to5Mac",
+      "tag": "Deals",
+      "note": "A new iPhone, iPad, or Mac from Christmas may come with three free months of Apple One. Set it up this week and you have until March to claim it."
     }
   ]
 }
