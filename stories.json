@@ -1,62 +1,62 @@
 {
-  "date": "2026-12-31",
-  "greeting": "Good morning, Rick! Happy New Year's Eve, here's a relaxed look at the tech news to wrap up 2026.",
+  "date": "2027-01-01",
+  "greeting": "Happy New Year, Rick! Grab your coffee and ease into 2027 with a few fun tech stories.",
   "items": [
     {
-      "title": "Tesla tops Consumer Reports owner satisfaction ranking as Musk says owners are the happiest",
-      "url": "https://www.teslarati.com/tesla-consumer-reports-owner-satisfaction/",
-      "source": "Teslarati",
+      "title": "SpaceX launches Grok 5 beta, here's who can try it now",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
+      "source": "9to5Mac",
       "tag": "Big story",
-      "note": "Tesla came out on top in Consumer Reports' latest owner satisfaction ranking, with 86% of owners saying they would buy their car again. A nice way for Tesla to close out 2026."
+      "note": "SpaceX opened up its new Grok 5 AI model to Ultra subscribers and invited testers, and says it answers about 60% faster. A big one to watch since it ties right into SpaceX."
     },
     {
-      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
-      "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
-      "source": "MacRumors",
+      "title": "iPhone users now getting a new payout from the $95 million Siri settlement",
+      "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+      "source": "9to5Mac",
       "tag": "Apple",
-      "note": "As the iPhone turns twenty next year, rumors are already swirling about what Apple has cooked up for 2027. You might see some interesting new gadgets on the horizon for your Apple ecosystem."
+      "note": "A second, smaller round of Siri settlement payments is landing in bank accounts now, labeled 'Lopez Voice Asst.' If you filed a claim, check your account for a little bonus."
     },
     {
-      "title": "How to Clear Out Your iPhone Storage Without Deleting a Single Photo",
-      "url": "https://www.cnet.com/tech/services-and-software/adjust-these-settings-to-free-up-storage-space-on-iphone/",
-      "source": "CNET",
+      "title": "Car Keys in Apple Wallet rolling out to Chevrolet and GMC",
+      "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+      "source": "9to5Mac",
       "tag": "Apple",
-      "note": "Running low on iPhone space? This quick guide shows where hidden stuff like old Messages attachments piles up, so you can free room without losing any pictures."
+      "note": "Some 2026 and 2027 Tahoes, Suburbans, and Yukons can now use your iPhone as the car key, in beta. Handy if you ever want to leave the key fob at home."
     },
     {
-      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "source": "Engadget",
+      "title": "Apple stock closes 2026 up 24%, its longest winning streak since 2014",
+      "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
+      "source": "9to5Mac",
+      "tag": "Apple",
+      "note": "Despite a CEO change, parts shortages, and AI worries, Apple shares finished the year up 24%. Good news for anyone holding big tech stocks heading into 2027."
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "source": "TechCrunch",
       "tag": "AI",
-      "note": "A new report says SpaceX spent over a year using Anthropic's Claude to help improve its own Grok chatbot, something Anthropic's rules forbid. Worth keeping an eye on since it touches SpaceX, and Anthropic has not commented yet."
+      "note": "OpenAI's AI agents came up with new math ideas that surprised real mathematicians. It is a wild sign that AI may be starting to create, not just copy."
     },
     {
-      "title": "Tesla Cybercab will open up to pets, not just service animals, Musk says",
-      "url": "https://www.teslarati.com/tesla-cybercab-pets-rules-musk/",
-      "source": "Teslarati",
-      "tag": "Cars",
-      "note": "Elon Musk announced that upcoming robotaxis will allow passengers to travel with their pets, rather than just service animals. It is a fun policy update for animal lovers who plan on using autonomous rides."
-    },
-    {
-      "title": "Houston seen from a spacewalk: Space photo of the day",
-      "url": "https://www.space.com/space-exploration/international-space-station/home-of-human-spaceflight-from-space-space-photo-of-the-day-for-dec-30-2026",
-      "source": "Space.com",
+      "title": "FCC grants second approval for an orbital AI data center",
+      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+      "source": "Engadget",
       "tag": "Science/Space",
-      "note": "During a spacewalk outside the space station on Dec. 27, NASA astronaut Anil Menon snapped a photo looking down on Houston, Texas. A fun look at Space City from about 250 miles up."
+      "note": "The FCC cleared a company called Starcloud to launch up to 88,000 satellites that would act as AI computer centers in space. It follows a similar approval for SpaceX in November."
     },
     {
-      "title": "Travel through cosmic time with the best astronomy images of 2026",
-      "url": "https://www.space.com/astronomy/travel-through-cosmic-time-with-the-best-astronomy-images-of-2026",
-      "source": "Space.com",
-      "tag": "Science/Space",
-      "note": "Take a look back at some of the most breathtaking deep space photos captured over the past twelve months. Telescopes have given us unbelievable views of the universe this year."
-    },
-    {
-      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "title": "Amazon's 'indigenous breads,' thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
       "source": "Ars Technica",
+      "tag": "Science/Space",
+      "note": "For decades scientists thought lumps dug up in the Amazon were a fungus, but it turns out locals were right: they are real bread, some from the 1200s, buried for storage. A fun little mystery solved."
+    },
+    {
+      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
+      "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+      "source": "Engadget",
       "tag": "Fun",
-      "note": "Scientists took a playful look at the famous Spinal Tap joke about doomed drummers and checked whether real drummers actually die younger. A light, funny read for New Year's Eve."
+      "note": "Movie star Hedy Lamarr co-invented a radio trick during World War II that later helped make Wi-Fi and Bluetooth possible. A great bit of trivia for the family."
     }
   ]
 }
