@@ -1,62 +1,62 @@
 {
-  "date": "2027-01-01",
-  "greeting": "Happy New Year, Rick! Grab your coffee and ease into 2027 with a few fun tech stories.",
+  "date": "2027-01-02",
+  "greeting": "Good morning, Rick! Grab your coffee and check out the top tech headlines to start your Saturday morning right.",
   "items": [
     {
-      "title": "SpaceX launches Grok 5 beta, here's who can try it now",
-      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-      "source": "9to5Mac",
+      "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
+      "url": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/",
+      "source": "MacRumors",
       "tag": "Big story",
-      "note": "SpaceX opened up its new Grok 5 AI model to Ultra subscribers and invited testers, and says it answers about 60% faster. A big one to watch since it ties right into SpaceX."
+      "note": "More states are adding driver's licenses to the iPhone Wallet app this year, starting with Connecticut. It is already in 16 states and works at some TSA airport checkpoints."
     },
     {
-      "title": "iPhone users now getting a new payout from the $95 million Siri settlement",
-      "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+      "title": "Apple New Year deals: MacBook Air $300 off, Series 12 $100 off, Mac Studio all-time low, AirPods, more",
+      "url": "https://9to5mac.com/2027/01/02/apple-new-year-deals-macbook-air-300-off-series-12-100-off-mac-studio-all-time-low-airpods-more/",
       "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "A second, smaller round of Siri settlement payments is landing in bank accounts now, labeled 'Lopez Voice Asst.' If you filed a claim, check your account for a little bonus."
+      "tag": "Deals",
+      "note": "Amazon is bringing back big New Year price cuts on Apple gear, including nearly $300 off the M5 MacBook Air and $100 off the Apple Watch Series 12. A good time to grab something if you have been waiting."
     },
     {
-      "title": "Car Keys in Apple Wallet rolling out to Chevrolet and GMC",
-      "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
-      "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "Some 2026 and 2027 Tahoes, Suburbans, and Yukons can now use your iPhone as the car key, in beta. Handy if you ever want to leave the key fob at home."
+      "title": "Watch Tesla FSD v15.2.1 handle LA downpours in nearly zero visibility",
+      "url": "https://www.teslarati.com/tesla-fsd-v15-2-1-heavy-rain/",
+      "source": "Teslarati",
+      "tag": "Cars",
+      "note": "Tesla owners are testing out the newest Full Self Driving software in heavy storm conditions. It is impressive to see how autonomous driving tech handles tough visibility on the road."
     },
     {
-      "title": "Apple stock closes 2026 up 24%, its longest winning streak since 2014",
-      "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
-      "source": "9to5Mac",
-      "tag": "Apple",
-      "note": "Despite a CEO change, parts shortages, and AI worries, Apple shares finished the year up 24%. Good news for anyone holding big tech stocks heading into 2027."
-    },
-    {
-      "title": "AI is coming up with math that even experts find strange",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source": "TechCrunch",
-      "tag": "AI",
-      "note": "OpenAI's AI agents came up with new math ideas that surprised real mathematicians. It is a wild sign that AI may be starting to create, not just copy."
-    },
-    {
-      "title": "FCC grants second approval for an orbital AI data center",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
-      "source": "Engadget",
+      "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+      "url": "https://www.space.com/space-exploration/missions/artemis-iii-starship-blue-moon-and-more-12-space-missions-to-watch-in-2027",
+      "source": "Space.com",
       "tag": "Science/Space",
-      "note": "The FCC cleared a company called Starcloud to launch up to 88,000 satellites that would act as AI computer centers in space. It follows a similar approval for SpaceX in November."
+      "note": "NASA's Artemis III moon mission with SpaceX's Starship is on tap for this year, along with Blue Origin's Blue Moon lander and more. A handy list of the launches worth watching in 2027."
     },
     {
-      "title": "Amazon's 'indigenous breads,' thought to be a fungus, were actually bread",
-      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "title": "Your iPhone Can Show You Where You Went in 2026",
+      "url": "https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/",
+      "source": "MacRumors",
+      "tag": "Apple",
+      "note": "Apple Maps can show places you visited last year. On your iPhone, open Maps, tap Places, then Visited Places for a fun look back at 2026."
+    },
+    {
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
       "source": "Ars Technica",
-      "tag": "Science/Space",
-      "note": "For decades scientists thought lumps dug up in the Amazon were a fungus, but it turns out locals were right: they are real bread, some from the 1200s, buried for storage. A fun little mystery solved."
+      "tag": "Fun",
+      "note": "Scientists have discovered a surprising link between quantum physics and ordinary soap bubbles. It turns out basic soap solutions flowing past obstacles match complex quantum behavior."
     },
     {
-      "title": "This Hollywood actress helped pave the way for Wi-Fi and Bluetooth",
-      "url": "https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/",
+      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
       "source": "Engadget",
-      "tag": "Fun",
-      "note": "Movie star Hedy Lamarr co-invented a radio trick during World War II that later helped make Wi-Fi and Bluetooth possible. A great bit of trivia for the family."
+      "tag": "AI",
+      "note": "An AI transcription gadget company recently disclosed a security breach that exposed customer audio and summaries. It is a good reminder to keep a close eye on the privacy practices of newer AI tools."
+    },
+    {
+      "title": "Venus, Mars and Jupiter put on a show this January, here's when to see them",
+      "url": "https://www.space.com/stargazing/venus-mars-and-jupiter-put-on-a-show-this-january-heres-when-to-see-them",
+      "source": "Space.com",
+      "tag": "Science/Space",
+      "note": "Bright Venus is up before sunrise, and Mars and Jupiter are getting brighter all month. Step outside on a clear Texas night and you can spot all three without a telescope."
     }
   ]
 }
